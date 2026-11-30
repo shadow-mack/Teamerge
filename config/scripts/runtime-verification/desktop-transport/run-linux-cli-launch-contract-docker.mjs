@@ -53,7 +53,7 @@ const CASES = [
   {
     name: 'nofuse-userns-bundled-worktree',
     expectStatus: 1,
-    expectOutput: "Teamerge is not running. Run 'orca open' first.",
+    expectOutput: "Teamerge is not running. Run 'teamerge open' first.",
     why: 'A runtime-dependent command must report the missing runtime, not abort.'
   },
   {
