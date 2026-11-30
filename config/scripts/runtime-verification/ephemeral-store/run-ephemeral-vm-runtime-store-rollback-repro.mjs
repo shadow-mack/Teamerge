@@ -55,7 +55,8 @@ function extractSource(commit, name) {
     allowedExitCodes: [0, 128]
   })
   if (available.status !== 0) {
-    run('git', ['fetch', '--no-tags', '--depth=1', 'origin', commit])
+    // Teamerge's history was rebuilt, so this baseline commit only exists upstream.
+    run('git', ['fetch', '--no-tags', '--depth=1', 'https://github.com/stablyai/orca.git', commit])
   }
   const destination = join(tempRoot, name)
   const archive = join(tempRoot, `${name}.tar`)
