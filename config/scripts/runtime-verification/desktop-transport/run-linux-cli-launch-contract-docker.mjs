@@ -27,7 +27,7 @@ const CASES = [
   {
     name: 'nofuse-userns-bundled-help',
     expectStatus: 0,
-    expectOutput: 'Usage: orca <command>',
+    expectOutput: 'Usage: teamerge <command>',
     why: 'The bundled launcher must run with no FUSE, no display, and userns restricted (#11609, #12530).'
   },
   {
@@ -47,7 +47,7 @@ const CASES = [
     name: 'nofuse-userns-bundled-skills',
     expectStatus: 0,
     // Why: the rendered help header, not a bare 'skills' — the case name contains that word.
-    expectOutput: 'Usage: orca skills',
+    expectOutput: 'Usage: teamerge skills',
     why: 'skills is a pure-text command that must never need Chromium (#14229).'
   },
   {
@@ -59,7 +59,7 @@ const CASES = [
   {
     name: 'nofuse-nosandbox-direct-binary-skills',
     expectStatus: 0,
-    expectOutput: 'Usage: orca skills',
+    expectOutput: 'Usage: teamerge skills',
     why: 'A direct binary launch that reaches JavaScript must run the command, not boot a GUI (#14229).'
   },
   {
