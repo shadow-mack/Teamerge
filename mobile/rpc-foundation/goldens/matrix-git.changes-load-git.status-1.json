@@ -4,6 +4,15 @@
   "family": "git.changes-load",
   "namedDeltas": [],
   "values": {
+    "00f9a21ad186": {
+      "branchCompareState": {
+        "kind": "idle"
+      },
+      "screenState": {
+        "kind": "unavailable",
+        "message": "Update Teamerge desktop to use Source Control on mobile."
+      }
+    },
     "19bb6c737352": {
       "branchCompareState": {
         "kind": "idle"
@@ -72,15 +81,6 @@
       "screenState": {
         "kind": "error",
         "message": "Unable to load source control"
-      }
-    },
-    "25657dcfb625": {
-      "branchCompareState": {
-        "kind": "idle"
-      },
-      "screenState": {
-        "kind": "unavailable",
-        "message": "Update Orca desktop to use Source Control on mobile."
       }
     },
     "2b017ef94a43": {
@@ -1046,7 +1046,7 @@
           "settlements": {
             "mount": "eb79a9b3682a"
           },
-          "state": "25657dcfb625",
+          "state": "00f9a21ad186",
           "effects": []
         }
       },
@@ -1058,7 +1058,7 @@
           "settlements": {
             "mount": "eb79a9b3682a"
           },
-          "state": "25657dcfb625",
+          "state": "00f9a21ad186",
           "effects": []
         }
       },

@@ -49,6 +49,11 @@
       "ordinal": 7,
       "value": false
     },
+    "166d8320db96": {
+      "name": "error",
+      "ordinal": 21,
+      "value": "Update Teamerge on the executing server to edit this item or load its repository options."
+    },
     "1a9d59ef3162": {
       "name": "status.get#1",
       "ordinal": 17,
@@ -193,11 +198,6 @@
         }
       }
     },
-    "2f5158a37621": {
-      "name": "error",
-      "ordinal": 21,
-      "value": "The Orca server connection changed. Try again."
-    },
     "38e625888db0": {
       "name": "mutatingStatus",
       "ordinal": 25,
@@ -334,6 +334,57 @@
         }
       ]
     },
+    "85982e799b27": {
+      "error": "The Teamerge server connection changed. Try again.",
+      "item": {
+        "provider": "github",
+        "source": {
+          "id": "github:issue:9",
+          "labels": ["bug"],
+          "number": 9,
+          "repoId": "repo-1",
+          "reviewRequests": [],
+          "state": "open",
+          "type": "issue",
+          "url": "https://github.com/owner/repo/issues/9"
+        },
+        "title": "An issue"
+      },
+      "items": [
+        {
+          "provider": "gitlab",
+          "source": {
+            "id": "gitlab:issue:4",
+            "labels": ["bug"],
+            "number": 4,
+            "projectRef": {
+              "host": "gitlab.com",
+              "path": "group/project"
+            },
+            "repoId": "repo-1",
+            "state": "opened",
+            "type": "issue"
+          },
+          "title": "A GitLab issue"
+        }
+      ],
+      "mutating": false,
+      "payload": {
+        "assignees": [],
+        "body": "body",
+        "comments": [
+          {
+            "author": "octocat",
+            "body": "a thought",
+            "createdAt": "2020-01-01T00:00:00.000Z",
+            "id": "comment-2"
+          }
+        ],
+        "labels": ["bug"],
+        "pipelineJobs": [],
+        "provider": "gitlab"
+      }
+    },
     "87cd6a741359": {
       "name": "status.get#1",
       "ordinal": 17,
@@ -420,6 +471,62 @@
         "$rpc": "null"
       }
     },
+    "932b7815afaf": {
+      "error": "Update Teamerge on the executing server to edit this item or load its repository options.",
+      "item": {
+        "provider": "github",
+        "source": {
+          "id": "github:issue:9",
+          "labels": ["bug"],
+          "number": 9,
+          "repoId": "repo-1",
+          "reviewRequests": [],
+          "state": "open",
+          "type": "issue",
+          "url": "https://github.com/owner/repo/issues/9"
+        },
+        "title": "An issue"
+      },
+      "items": [
+        {
+          "provider": "gitlab",
+          "source": {
+            "id": "gitlab:issue:4",
+            "labels": ["bug"],
+            "number": 4,
+            "projectRef": {
+              "host": "gitlab.com",
+              "path": "group/project"
+            },
+            "repoId": "repo-1",
+            "state": "opened",
+            "type": "issue"
+          },
+          "title": "A GitLab issue"
+        }
+      ],
+      "mutating": false,
+      "payload": {
+        "assignees": [],
+        "body": "body",
+        "comments": [
+          {
+            "author": "octocat",
+            "body": "a thought",
+            "createdAt": "2020-01-01T00:00:00.000Z",
+            "id": "comment-2"
+          }
+        ],
+        "labels": ["bug"],
+        "pipelineJobs": [],
+        "provider": "gitlab"
+      }
+    },
+    "978eb9c64bcf": {
+      "name": "error",
+      "ordinal": 21,
+      "value": "The Teamerge server connection changed. Try again."
+    },
     "98d8019d44b9": {
       "name": "status.get#1",
       "ordinal": 17,
@@ -503,57 +610,6 @@
         }
       }
     },
-    "9a14ab19057c": {
-      "error": "Update Orca on the executing server to edit this item or load its repository options.",
-      "item": {
-        "provider": "github",
-        "source": {
-          "id": "github:issue:9",
-          "labels": ["bug"],
-          "number": 9,
-          "repoId": "repo-1",
-          "reviewRequests": [],
-          "state": "open",
-          "type": "issue",
-          "url": "https://github.com/owner/repo/issues/9"
-        },
-        "title": "An issue"
-      },
-      "items": [
-        {
-          "provider": "gitlab",
-          "source": {
-            "id": "gitlab:issue:4",
-            "labels": ["bug"],
-            "number": 4,
-            "projectRef": {
-              "host": "gitlab.com",
-              "path": "group/project"
-            },
-            "repoId": "repo-1",
-            "state": "opened",
-            "type": "issue"
-          },
-          "title": "A GitLab issue"
-        }
-      ],
-      "mutating": false,
-      "payload": {
-        "assignees": [],
-        "body": "body",
-        "comments": [
-          {
-            "author": "octocat",
-            "body": "a thought",
-            "createdAt": "2020-01-01T00:00:00.000Z",
-            "id": "comment-2"
-          }
-        ],
-        "labels": ["bug"],
-        "pipelineJobs": [],
-        "provider": "gitlab"
-      }
-    },
     "9d1f08a6e600": {
       "name": "error",
       "ordinal": 16,
@@ -605,57 +661,6 @@
       "name": "mutatingStatus",
       "ordinal": 22,
       "value": false
-    },
-    "af72cee469d2": {
-      "error": "The Orca server connection changed. Try again.",
-      "item": {
-        "provider": "github",
-        "source": {
-          "id": "github:issue:9",
-          "labels": ["bug"],
-          "number": 9,
-          "repoId": "repo-1",
-          "reviewRequests": [],
-          "state": "open",
-          "type": "issue",
-          "url": "https://github.com/owner/repo/issues/9"
-        },
-        "title": "An issue"
-      },
-      "items": [
-        {
-          "provider": "gitlab",
-          "source": {
-            "id": "gitlab:issue:4",
-            "labels": ["bug"],
-            "number": 4,
-            "projectRef": {
-              "host": "gitlab.com",
-              "path": "group/project"
-            },
-            "repoId": "repo-1",
-            "state": "opened",
-            "type": "issue"
-          },
-          "title": "A GitLab issue"
-        }
-      ],
-      "mutating": false,
-      "payload": {
-        "assignees": [],
-        "body": "body",
-        "comments": [
-          {
-            "author": "octocat",
-            "body": "a thought",
-            "createdAt": "2020-01-01T00:00:00.000Z",
-            "id": "comment-2"
-          }
-        ],
-        "labels": ["bug"],
-        "pipelineJobs": [],
-        "provider": "gitlab"
-      }
     },
     "b26dc20548a8": {
       "name": "actionItem",
@@ -798,11 +803,6 @@
           "ok": true
         }
       }
-    },
-    "da210729f992": {
-      "name": "error",
-      "ordinal": 21,
-      "value": "Update Orca on the executing server to edit this item or load its repository options."
     },
     "e0bebf1cd037": {
       "name": "status.get#1",
@@ -980,7 +980,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -998,7 +998,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1013,7 +1013,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1031,7 +1031,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1046,7 +1046,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1064,7 +1064,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1079,7 +1079,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1097,7 +1097,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1112,7 +1112,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1130,7 +1130,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1145,7 +1145,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1163,7 +1163,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1178,7 +1178,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1196,7 +1196,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1211,7 +1211,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "9a14ab19057c",
+          "state": "932b7815afaf",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1229,7 +1229,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "da210729f992",
+            "166d8320db96",
             "ac29c6ccf3a3"
           ]
         }
@@ -1244,7 +1244,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "af72cee469d2",
+          "state": "85982e799b27",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1262,7 +1262,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "2f5158a37621",
+            "978eb9c64bcf",
             "ac29c6ccf3a3"
           ]
         }
@@ -1277,7 +1277,7 @@
             "gitlab-status-0": "eb79a9b3682a",
             "github-metadata-1": "eb79a9b3682a"
           },
-          "state": "af72cee469d2",
+          "state": "85982e799b27",
           "effects": [
             "cc2ece9478f0",
             "eda130337c99",
@@ -1295,7 +1295,7 @@
             "9d1f08a6e600",
             "5a062aaf1adc",
             "f3640f6ae8be",
-            "2f5158a37621",
+            "978eb9c64bcf",
             "ac29c6ccf3a3"
           ]
         }

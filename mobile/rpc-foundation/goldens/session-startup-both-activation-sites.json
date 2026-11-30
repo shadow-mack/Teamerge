@@ -26,18 +26,18 @@
       "ordinal": 28,
       "value": {}
     },
-    "343bb26c2588": {
-      "name": "toast",
-      "ordinal": 11,
-      "value": {
-        "durationMs": 3000,
-        "message": "Open Orca on the host to wake sleeping agents."
-      }
-    },
     "38b377793c34": {
       "name": "ensure-session-tabs",
       "ordinal": 5,
       "value": {}
+    },
+    "459f951cd484": {
+      "name": "toast",
+      "ordinal": 24,
+      "value": {
+        "durationMs": 3000,
+        "message": "Open Teamerge on the host to wake sleeping agents."
+      }
     },
     "4669e4d646e8": {
       "name": "fetch-terminals",
@@ -79,6 +79,14 @@
       "ordinal": 8,
       "value": {
         "allowEmptyLoaded": true
+      }
+    },
+    "7f221801079f": {
+      "name": "toast",
+      "ordinal": 11,
+      "value": {
+        "durationMs": 3000,
+        "message": "Open Teamerge on the host to wake sleeping agents."
       }
     },
     "92e7422b7481": {
@@ -234,14 +242,6 @@
       "ordinal": 16,
       "value": {}
     },
-    "d2a0170e903b": {
-      "name": "toast",
-      "ordinal": 24,
-      "value": {
-        "durationMs": 3000,
-        "message": "Open Orca on the host to wake sleeping agents."
-      }
-    },
     "d4bedafff7b3": {
       "name": "clear-pending-live-input-commit",
       "ordinal": 14,
@@ -392,7 +392,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71"
           ]
         }
@@ -415,7 +415,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71",
             "04f9f79493f1"
           ]
@@ -440,7 +440,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71",
             "04f9f79493f1",
             "d4bedafff7b3",
@@ -473,7 +473,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71",
             "04f9f79493f1",
             "d4bedafff7b3",
@@ -484,7 +484,7 @@
             "791c598994de",
             "14cc324e5867",
             "ad31ee4e38f7",
-            "d2a0170e903b"
+            "459f951cd484"
           ]
         }
       },
@@ -507,7 +507,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71",
             "04f9f79493f1",
             "d4bedafff7b3",
@@ -518,7 +518,7 @@
             "791c598994de",
             "14cc324e5867",
             "ad31ee4e38f7",
-            "d2a0170e903b",
+            "459f951cd484",
             "c03aaed85eb1",
             "d5099139e4c2"
           ]
@@ -543,7 +543,7 @@
             "4669e4d646e8",
             "a193ad4304cb",
             "7953dfb08a13",
-            "343bb26c2588",
+            "7f221801079f",
             "da6deb44ce71",
             "04f9f79493f1",
             "d4bedafff7b3",
@@ -554,7 +554,7 @@
             "791c598994de",
             "14cc324e5867",
             "ad31ee4e38f7",
-            "d2a0170e903b",
+            "459f951cd484",
             "c03aaed85eb1",
             "d5099139e4c2",
             "5543ee241dbb",

@@ -51,7 +51,7 @@ describe('prepareLocalWorktreeRootForRepo', () => {
     getWslHomeAsyncMock.mockReset().mockResolvedValue(null)
     runningStateMock.mockReset().mockResolvedValue('running')
     store.getSettings.mockReset().mockReturnValue({
-      workspaceDir: '/Users/alice/orca/workspaces',
+      workspaceDir: '/Users/alice/teamerge/workspaces',
       nestWorkspaces: false
     })
   })
