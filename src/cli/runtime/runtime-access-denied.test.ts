@@ -39,7 +39,7 @@ class TestSocket extends EventEmitter {
 }
 
 const RESTART_OR_ABSENT_ADVICE =
-  /Restart Teamerge and try again|Teamerge is not running|Run 'orca open' first/
+  /Restart Teamerge and try again|Teamerge is not running|Run '(?:teamerge|orca) open' first/
 
 let socket: TestSocket
 
@@ -88,7 +88,7 @@ describe('runtime access denied', () => {
     expect(human).toContain(
       `Permission denied connecting to Teamerge (${code}). Teamerge may be running normally`
     )
-    expect(human).toContain("Next step: Do not restart Teamerge or run 'orca open'")
+    expect(human).toContain("Next step: Do not restart Teamerge or run 'teamerge open'")
     expect(human).not.toMatch(RESTART_OR_ABSENT_ADVICE)
     expect(human).not.toContain('private-runtime')
   })

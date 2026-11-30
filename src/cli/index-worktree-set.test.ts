@@ -74,7 +74,7 @@ describe('orca cli worktree awareness', () => {
         const output = JSON.parse(logSpy.mock.calls.at(-1)?.[0] ?? '{}').error
         expect(output.message).toContain(`Parent selector "${parent}" is a folder.`)
         expect(output.message).toContain(
-          'Folder parents are accepted only by orca worktree create.'
+          'Folder parents are accepted only by teamerge worktree create.'
         )
         expect(process.exitCode).toBe(1)
       }

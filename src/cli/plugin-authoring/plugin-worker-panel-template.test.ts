@@ -22,9 +22,9 @@ async function workerPanelPlugin(): Promise<string> {
   return dir
 }
 
-describe('orca plugin create --template worker-panel', () => {
+describe('teamerge plugin create --template worker-panel', () => {
   it(
-    "passes its own panel and worker tests under `orca plugin test` on Teamerge's runtime",
+    "passes its own panel and worker tests under `teamerge plugin test` on Teamerge's runtime",
     async () => {
       const dir = await workerPanelPlugin()
       const files = await findPluginTestFiles(dir)
@@ -46,7 +46,7 @@ describe('orca plugin create --template worker-panel', () => {
   )
 
   it(
-    '`orca plugin check` renders the panel with its worker in each scenario',
+    '`teamerge plugin check` renders the panel with its worker in each scenario',
     async () => {
       const dir = await workerPanelPlugin()
       const panels = await checkPluginPanels(dir)

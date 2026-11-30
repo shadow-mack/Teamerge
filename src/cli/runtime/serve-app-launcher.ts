@@ -18,7 +18,7 @@ export function appCliName(platform: NodeJS.Platform): string {
 }
 
 const NOT_AN_APP_CLI =
-  "This `orca` command isn't running from an installed Teamerge app. On a host Teamerge reaches over SSH, it belongs to that connection's server and can't start one of its own."
+  "This `teamerge` command isn't running from an installed Teamerge app. On a host Teamerge reaches over SSH, it belongs to that connection's server and can't start one of its own."
 
 export function serverOnlyServeMessage(platform: NodeJS.Platform): string {
   return `${NOT_AN_APP_CLI} Install the Teamerge app on this machine and run \`${appCliName(platform)} serve\` from a plain login shell, or set ORCA_APP_EXECUTABLE to the Teamerge app executable.`

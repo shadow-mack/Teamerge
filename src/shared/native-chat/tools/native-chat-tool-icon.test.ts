@@ -179,8 +179,8 @@ describe('native chat tool icons', () => {
 
     it('reads shell calls that drive the Teamerge browser CLI as a browser run', () => {
       const run = [
-        { name: 'Bash', input: { command: 'orca snapshot' } },
-        { name: 'shell', input: { command: "/bin/zsh -lc 'orca click --element e3'" } }
+        { name: 'Bash', input: { command: 'teamerge snapshot' } },
+        { name: 'shell', input: { command: "/bin/zsh -lc 'teamerge click --element e3'" } }
       ]
 
       expect(nativeChatToolRunCategory(run)).toBe('browser')
@@ -188,7 +188,7 @@ describe('native chat tool icons', () => {
       expect(
         nativeChatToolRunCategory([
           ...run,
-          { name: 'Bash', input: { command: 'orca worktree ls' } }
+          { name: 'Bash', input: { command: 'teamerge worktree ls' } }
         ])
       ).toBeNull()
     })

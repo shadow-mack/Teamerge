@@ -20,7 +20,7 @@ async function editorPlugin(): Promise<string> {
   return dir
 }
 
-describe('orca plugin create --template editor', () => {
+describe('teamerge plugin create --template editor', () => {
   it('writes the recipe: a session-based TypeScript editor in an isolated frame', async () => {
     const dir = await editorPlugin()
     const manifest: unknown = JSON.parse(await readFile(join(dir, 'orca-plugin.json'), 'utf8'))

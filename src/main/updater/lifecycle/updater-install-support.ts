@@ -57,12 +57,12 @@ export abstract class UpdaterInstallSupport extends UpdaterCheckState {
         { phase, version: version || null },
         {
           level: 'warn',
-          message: 'Update install deferred while hosting orca serve'
+          message: 'Update install deferred while hosting teamerge serve'
         }
       )
     }
     this.sendErrorStatus(
-      'This orca serve process was not started by an update-capable supervisor. Keep it running and update Teamerge through its service manager.',
+      'This teamerge serve process was not started by an update-capable supervisor. Keep it running and update Teamerge through its service manager.',
       true
     )
     return true

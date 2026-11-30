@@ -141,7 +141,7 @@ describe('automation run command output', () => {
       queueRun(run())
       await main(['automations', 'run', AUTOMATION_ID, ...flags], '/tmp/repo')
       expect(String(log.mock.calls[0]?.[0]).split('\n').at(-1)).toBe(
-        `Follow up on the same host and profile (preserve your connection/profile settings): orca automations runs --id ${AUTOMATION_ID}`
+        `Follow up on the same host and profile (preserve your connection/profile settings): teamerge automations runs --id ${AUTOMATION_ID}`
       )
       queueRun(run())
       await main(['automations', 'run', AUTOMATION_ID, ...flags, '--json'], '/tmp/repo')

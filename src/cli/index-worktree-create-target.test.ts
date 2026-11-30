@@ -461,7 +461,7 @@ describe('orca cli worktree awareness', () => {
     process.exitCode = priorExitCode
   })
 
-  it('accepts the host alias that `orca host list` prints', async () => {
+  it('accepts the host alias that `teamerge host list` prints', async () => {
     queueFixtures(
       callMock,
       okFixture('req_ssh_targets', {

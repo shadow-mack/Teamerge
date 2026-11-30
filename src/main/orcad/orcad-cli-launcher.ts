@@ -38,7 +38,8 @@ export async function prepareOrcadCliLauncher(): Promise<void> {
   const script = buildUnixCliLauncher(process.execPath, entry, userDataPath, 'node')
   await mkdir(binDir, { recursive: true })
   // Older clients type the Linux desktop `orca-ide claude-teams` into server terminals.
-  const names = process.platform === 'linux' ? ['orca', 'orca-ide'] : ['orca']
+  const names =
+    process.platform === 'linux' ? ['orca', 'orca-ide', 'teamerge'] : ['orca', 'teamerge']
   for (const name of names) {
     const path = join(binDir, name)
     const current = await readFile(path, 'utf8').catch(() => null)
@@ -73,13 +74,15 @@ async function prepareWindowsLauncher(
   await mkdir(binDir, { recursive: true })
   await removeRetiredLaunchers(binDir)
   const binary = await readFile(source)
-  if (!(await nodeFileContentsEqual(path, binary).catch(() => false))) {
-    try {
-      writeFileAtomically(path, binary)
-    } catch {
-      // Windows locks running images against overwrite but allows retirement by rename.
-      await rename(path, `${path}.${randomUUID()}${RETIRED_LAUNCHER_SUFFIX}`)
-      writeFileAtomically(path, binary)
+  for (const target of [path, join(binDir, 'teamerge.exe')]) {
+    if (!(await nodeFileContentsEqual(target, binary).catch(() => false))) {
+      try {
+        writeFileAtomically(target, binary)
+      } catch {
+        // Windows locks running images against overwrite but allows retirement by rename.
+        await rename(target, `${target}.${randomUUID()}${RETIRED_LAUNCHER_SUFFIX}`)
+        writeFileAtomically(target, binary)
+      }
     }
   }
   const configPath = join(binDir, ORCAD_WINDOWS_CLI_LAUNCHER_CONFIG_FILENAME)
@@ -94,7 +97,11 @@ async function removeRetiredLaunchers(binDir: string): Promise<void> {
   const names = await readdir(binDir).catch(() => [])
   await Promise.all(
     names
-      .filter((name) => name.startsWith('orca.exe.') && name.endsWith(RETIRED_LAUNCHER_SUFFIX))
+      .filter(
+        (name) =>
+          (name.startsWith('orca.exe.') || name.startsWith('teamerge.exe.')) &&
+          name.endsWith(RETIRED_LAUNCHER_SUFFIX)
+      )
       // Running retired images remain until a later cleanup.
       .map((name) => rm(join(binDir, name), { force: true }).catch(() => {}))
   )

@@ -60,8 +60,8 @@ export function federatedUnknownReceipt(
     effects: [],
     residualResources: [],
     nextCommands: [
-      `orca orchestration worker-show --dispatch ${worker.dispatch_id} --json`,
-      `orca orchestration worker-abandon --dispatch ${worker.dispatch_id} --json`
+      `teamerge orchestration worker-show --dispatch ${worker.dispatch_id} --json`,
+      `teamerge orchestration worker-abandon --dispatch ${worker.dispatch_id} --json`
     ]
   }
 }

@@ -42,7 +42,7 @@ export function approvalRerunCommand(rawArgs: readonly string[], fingerprint: st
     }
     kept.push(arg)
   }
-  return ['orca', ...kept, '--approve', fingerprint].map(quoteCliCommandArgument).join(' ')
+  return ['teamerge', ...kept, '--approve', fingerprint].map(quoteCliCommandArgument).join(' ')
 }
 
 function approvalFingerprintOf(data: unknown): string | null {
@@ -152,7 +152,7 @@ function formatDevLoad(result: DevLoadResult): string {
   return [
     `${result.added ? 'Loaded' : 'Reloaded'} ${result.pluginKey} from ${result.path} (${how}).`,
     result.plugin ? formatPluginRow(result.plugin) : '',
-    'Teamerge reloads it (and restarts its worker) when its files change; `orca plugin logs` shows what it printed.'
+    'Teamerge reloads it (and restarts its worker) when its files change; `teamerge plugin logs` shows what it printed.'
   ]
     .filter(Boolean)
     .join('\n')
@@ -192,7 +192,7 @@ export function requirePluginKey(ctx: HandlerContext): string {
   if (!key || !isQualifiedPluginKey(key)) {
     throw new RuntimeClientError(
       'invalid_argument',
-      'Pass a plugin key such as acme.dusk; `orca plugin list` shows them.'
+      'Pass a plugin key such as acme.dusk; `teamerge plugin list` shows them.'
     )
   }
   return key

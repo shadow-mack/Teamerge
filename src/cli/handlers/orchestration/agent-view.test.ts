@@ -86,7 +86,7 @@ describe('orchestration agent views', () => {
       failedStage: 'agent_ready',
       lastError: 'Agent did not reach a ready prompt within 60000ms.',
       residualResources: [{ kind: 'terminal', id: 'term_agent', ownership: 'owned' }],
-      recovery: 'Close it with: orca orchestration worker-release --dispatch ctx_1'
+      recovery: 'Close it with: teamerge orchestration worker-release --dispatch ctx_1'
     })
 
     expect(stdout).toBe(
@@ -359,7 +359,7 @@ describe('orchestration agent views', () => {
       stage: 'turn_start_unobserved',
       turnStart: 'unobserved',
       lastError: 'The agent did not show that it started the task.',
-      nextCommands: ['orca orchestration worker-abandon --dispatch ctx_1 --json']
+      nextCommands: ['teamerge orchestration worker-abandon --dispatch ctx_1 --json']
     })
 
     expect(stdout).toBe(
@@ -401,7 +401,7 @@ describe('orchestration agent views', () => {
   })
 
   it('keeps colliding payload fields, never edits message text, and drops the runtime banner', async () => {
-    const body = '[Reply: orca orchestration reply --id x --body "quoted by the worker"]'
+    const body = '[Reply: teamerge orchestration reply --id x --body "quoted by the worker"]'
     const { stdout } = await run(
       'check',
       [

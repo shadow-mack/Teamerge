@@ -63,7 +63,7 @@ function readFixture(overrides: Record<string, unknown> = {}) {
   })
 }
 
-describe('orca terminal read --screen', () => {
+describe('teamerge terminal read --screen', () => {
   useWorktreeAwarenessEnvironment({
     callMock,
     serveOrcaAppMock,

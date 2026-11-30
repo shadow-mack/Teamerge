@@ -106,7 +106,7 @@ function printedResults(output: string): Extract<AiVaultSearchResponse, { kind: 
   return parsed
 }
 
-describe('orca search over the runtime RPC', () => {
+describe('teamerge search over the runtime RPC', () => {
   it('raises a malformed cursor through the CLI error channel', async () => {
     await expect(
       runSearch(
@@ -165,7 +165,7 @@ describe('orca search over the runtime RPC', () => {
   })
 })
 
-describe('orca search --json', () => {
+describe('teamerge search --json', () => {
   it('drops the debug block the caller did not ask for', async () => {
     const withDebug = {
       ...resultsResponse,

@@ -285,7 +285,7 @@ describe('CLI cwd refusal through production creation and durable failed receipt
         expect(output).toBe(message)
       }
       expect(output).not.toContain('Next step:')
-      expect(output).not.toContain('orca repo list')
+      expect(output).not.toContain('teamerge repo list')
       expect(output).not.toContain('could not confirm the launch')
     }
     expect(create).toHaveBeenCalled()

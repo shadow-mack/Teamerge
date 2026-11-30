@@ -21,7 +21,7 @@ fn main() {
 
     let mut resource = winresource::WindowsResource::new();
     resource.set("ProductName", "Teamerge");
-    resource.set("FileDescription", "Orca Agent Hook");
+    resource.set("FileDescription", "Teamerge Agent Hook");
     resource.set("CompanyName", "Stably AI");
     resource.set(
         "LegalCopyright",

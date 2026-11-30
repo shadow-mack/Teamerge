@@ -147,7 +147,7 @@ function renderSystemdUnit(argv: string[], env: Record<string, string>): string 
     .join('\n')
   // Kill only the supervisor: it stops its server while the terminal daemon survives.
   return `[Unit]
-Description=Teamerge server (orca serve --supervise)
+Description=Teamerge server (teamerge serve --supervise)
 StartLimitIntervalSec=900
 StartLimitBurst=5
 

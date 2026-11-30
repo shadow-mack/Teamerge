@@ -677,7 +677,7 @@
         "remoteUnsupported": "Die Browser-Identität auf dem Remote-Host mit der Teamerge-CLI verwalten.",
         "loading": "Wird geladen…",
         "resetRequired": "Die Identitätsdaten müssen vor einer Änderung ausdrücklich zurückgesetzt werden.",
-        "resetRequiredCommand": "Über die Befehlszeile zurücksetzen: orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "Über die Befehlszeile zurücksetzen: teamerge browser identity set --mode <mode> --reset",
         "optionClean": "Bereinigt",
         "optionCleanTooltip": "Entfernt Teamerge- und Electron-Tokens zur Übereinstimmung mit importierten Chrome-Sitzungen.",
         "optionNative": "Nativ",
@@ -6434,8 +6434,8 @@
           "automationRunMissing": "Ausführungsverlauf nicht mehr verfügbar.",
           "automationAvailabilityUnavailable": "Verfügbarkeit der Automatisierung konnte nicht geprüft werden.",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "Von einem Agenten über `orca worktree create` erstellt",
-          "cliCreatedFromShell": "Über `orca worktree create` erstellt",
+          "cliCreatedFromAgent": "Von einem Agenten über `teamerge worktree create` erstellt",
+          "cliCreatedFromShell": "Über `teamerge worktree create` erstellt",
           "cliStartupAgent": "Mit {{value0}} gestartet",
           "cliCreated": "Durch Teamerge CLI erstellt",
           "linkedJira": "Verknüpft mit Jira {{value0}}"
@@ -7742,7 +7742,6 @@
           "5dae812f50": "Aktualisieren",
           "52e640f3a0": "CLI-Status aktualisieren",
           "38edbb5721": "Shell-Befehl",
-          "outsideOrcaDescription": "In Teamerge-Terminals ist `orca` bereits verfügbar. Diese Option aktivieren, um `orca` auch in Terminals außerhalb von Teamerge zu verwenden.",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "`{{value0}}` konnte nicht aus PATH entfernt werden.",
           "af5540930c": "`{{value0}}` aus PATH entfernt.",
@@ -10507,7 +10506,7 @@
               "b8ddd13195": "Agenten-Emulator",
               "1ad6fb6230": "Standardgerät",
               "ac0a985873": "Emulator-Skill",
-              "9353854ff3": "orca emulator",
+              "9353854ff3": "teamerge emulator",
               "d4b7833894": "Teamerge-CLI",
               "84e5706975": "serve-sim",
               "7c5a8a2bee": "xcode",
@@ -15854,7 +15853,6 @@
             "4795ac2d4a": "Beispielanfragen:",
             "53905bd076": "Entwicklungsvorschau: Das Terminal zur Skill-Einrichtung wird geöffnet.",
             "1da82af45b": "Bei der Teamerge CLI besteht Handlungsbedarf",
-            "ce13a742d0": "`orca` wurde in PATH registriert.",
             "d1a86c7eb5": "Einstellungen öffnen, um die CLI-Einrichtung abzuschließen.",
             "cliInstallFailed": "Teamerge CLI konnte nicht installiert werden.",
             "splitPrPrompt": "„Teile diesen PR auf zwei <term>Worktrees</term> auf und erstelle für jeden einen PR.“"
@@ -15960,7 +15958,7 @@
           },
           "MobileEmulatorAgentSetupGuideSteps": {
             "21f5687c07": "Teamerge-CLI-Skill",
-            "64fb057667": "Vermittelt Agenten die Befehle von orca emulator für diesen Worktree."
+            "64fb057667": "Vermittelt Agenten die Befehle von teamerge emulator für diesen Worktree."
           },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "Ausblenden",
@@ -20735,7 +20733,7 @@
       "continueButton": "Ohne CLI fortfahren",
       "title": "Teamerge-CLI nicht verfügbar",
       "message": "Teamerge konnte seine lokale Befehlsübertragung nicht starten.",
-      "detail": "Teamerge funktioniert weiterhin, aber Befehle wie orca status, orca terminal und orchestration sind in dieser Sitzung nicht verfügbar.\n\n{{guidance}}\n\nUrsache: {{cause}}",
+      "detail": "Teamerge funktioniert weiterhin, aber Befehle wie teamerge status, teamerge terminal und orchestration sind in dieser Sitzung nicht verfügbar.\n\n{{guidance}}\n\nUrsache: {{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge konnte seine Laufzeitdatei nicht schreiben. Die Berechtigungen für Orcas Datenordner prüfen und anschließend neu starten.",
         "storageUnavailable": "Der Datenträger ist möglicherweise voll oder schreibgeschützt. Speicherplatz freigeben und Teamerge anschließend neu starten.",
@@ -22694,13 +22692,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "Ungültiger Kopplungscode. Eine URL im Format orca://pair?... oder reine Kopplungsdaten erwartet.",
       "selfPairingCode": "Dieser Kopplungscode gehört zu dieser Teamerge-Instanz selbst. Den Code stattdessen auf dem anderen Computer erzeugen.",
-      "managedDeployment": "Teamerge betreibt diesen Server für dich auf einem SSH-Host; seine Kopplung kann hier nicht ersetzt oder entfernt werden. Zur Stilllegung `orca environment stop --environment <name> --yes` ausführen oder Einstellungen > Teamerge auf SSH-Hosts verwenden; falls der Host nicht mehr vorhanden ist, `orca environment forget --environment <name> --yes` ausführen.",
+      "managedDeployment": "Teamerge betreibt diesen Server für dich auf einem SSH-Host; seine Kopplung kann hier nicht ersetzt oder entfernt werden. Zur Stilllegung `teamerge environment stop --environment <name> --yes` ausführen oder Einstellungen > Teamerge auf SSH-Hosts verwenden; falls der Host nicht mehr vorhanden ist, `teamerge environment forget --environment <name> --yes` ausführen.",
       "sshAccessChangePending": "Die Änderung des SSH-Zugriffs für diesen Server wurde nicht abgeschlossen. Unter Einstellungen > Entfernte Teamerge-Server > SSH-Zugriff für gekoppelte Server erneut versuchen oder abbrechen, bevor die Kopplung ersetzt oder der Server entfernt wird.",
       "sshAccessLinked": "Die Verknüpfung des SSH-Zugriffs für diesen Server unter Einstellungen > Entfernte Teamerge-Server > SSH-Zugriff für gekoppelte Server aufheben, bevor die Kopplung ersetzt oder der Server entfernt wird.",
       "alreadyPairedCloudWorkspace": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Er gehört zu einem Cloud-Arbeitsbereich, der ihn beim Fortsetzen erneut koppelt.",
       "alreadyPairedCloudIdentity": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Der Server des Cloud-Arbeitsbereichs verwendet die Identität dieses Servers erneut und wurde daher nicht gespeichert.",
       "alreadyPairedWslHost": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Teamerge verwaltet ihn als WSL-Host, daher kann seine Kopplung hier nicht ersetzt werden.",
-      "alreadyPairedManagedDeployment": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Teamerge betreibt diesen Server für dich auf einem SSH-Host; seine Kopplung kann hier nicht ersetzt oder entfernt werden. Zur Stilllegung `orca environment stop --environment <name> --yes` ausführen oder Einstellungen > Teamerge auf SSH-Hosts verwenden; falls der Host nicht mehr vorhanden ist, `orca environment forget --environment <name> --yes` ausführen.",
+      "alreadyPairedManagedDeployment": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Teamerge betreibt diesen Server für dich auf einem SSH-Host; seine Kopplung kann hier nicht ersetzt oder entfernt werden. Zur Stilllegung `teamerge environment stop --environment <name> --yes` ausführen oder Einstellungen > Teamerge auf SSH-Hosts verwenden; falls der Host nicht mehr vorhanden ist, `teamerge environment forget --environment <name> --yes` ausführen.",
       "alreadyPairedSshAccessChangePending": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Die Änderung des SSH-Zugriffs für diesen Server wurde nicht abgeschlossen. Unter Einstellungen > Entfernte Teamerge-Server > SSH-Zugriff für gekoppelte Server erneut versuchen oder abbrechen, bevor die Kopplung ersetzt oder der Server entfernt wird.",
       "alreadyPairedSshAccessLinked": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Die Verknüpfung des SSH-Zugriffs für diesen Server unter Einstellungen > Entfernte Teamerge-Server > SSH-Zugriff für gekoppelte Server aufheben, bevor die Kopplung ersetzt oder der Server entfernt wird.",
       "alreadyPairedAddAgain": "Dieser Server ist bereits als „{{name}}“ gekoppelt. Zum Aktualisieren seiner Verbindung unter Einstellungen > Entfernte Teamerge-Server erneut hinzufügen.",

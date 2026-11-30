@@ -5,7 +5,7 @@ export const PORTS_COMMAND_SPECS: CommandSpec[] = [
   {
     path: ['ports'],
     summary: 'List the listening ports Teamerge detected for a workspace',
-    usage: 'orca ports [--worktree <selector>] [--all] [--json]',
+    usage: 'teamerge ports [--worktree <selector>] [--all] [--json]',
     allowedFlags: [...GLOBAL_FLAGS, 'worktree', 'all'],
     notes: [
       'Defaults to the Teamerge workspace that contains the current directory.',
@@ -14,10 +14,10 @@ export const PORTS_COMMAND_SPECS: CommandSpec[] = [
       'url is the address the dev server printed in a Teamerge terminal; it is missing when Teamerge did not see one.'
     ],
     examples: [
-      'orca ports',
-      'orca ports --worktree branch:feature/login --json',
-      'orca ports --all',
-      "orca ports --json | jq -r '.result.ports[0].advertisedUrl'"
+      'teamerge ports',
+      'teamerge ports --worktree branch:feature/login --json',
+      'teamerge ports --all',
+      "teamerge ports --json | jq -r '.result.ports[0].advertisedUrl'"
     ]
   }
 ]

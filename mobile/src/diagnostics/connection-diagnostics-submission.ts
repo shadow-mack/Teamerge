@@ -1,6 +1,5 @@
 import { clampUtf8TextPrefix } from '../../../src/shared/utf8-byte-limits'
 
-const CONNECTION_DIAGNOSTICS_ENDPOINT = 'https://www.onorca.dev/v1/feedback'
 const SUBMISSION_TIMEOUT_MS = 10_000
 const MAX_SUBMISSION_BYTES = 64 * 1024
 
@@ -17,11 +16,16 @@ export async function submitConnectionDiagnostics(
   submission: ConnectionDiagnosticsSubmission,
   fetchImpl: (url: string, init: RequestInit) => Promise<Response> = fetch
 ): Promise<ConnectionDiagnosticsSubmissionResult> {
+  // Opt-in, like desktop feedback: nothing leaves the phone unless the build names a service.
+  const endpoint = process.env.EXPO_PUBLIC_TEAMERGE_FEEDBACK_URL?.trim()
+  if (!endpoint) {
+    return { ok: false, error: 'not_configured' }
+  }
   const report = boundConnectionDiagnosticsReport(submission.report)
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), SUBMISSION_TIMEOUT_MS)
   try {
-    const response = await fetchImpl(CONNECTION_DIAGNOSTICS_ENDPOINT, {
+    const response = await fetchImpl(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

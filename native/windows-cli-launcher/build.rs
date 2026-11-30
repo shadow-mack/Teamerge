@@ -25,7 +25,7 @@ fn main() {
 
     let mut resource = winresource::WindowsResource::new();
     resource.set("ProductName", "Teamerge");
-    resource.set("FileDescription", "Orca CLI Launcher");
+    resource.set("FileDescription", "Teamerge CLI Launcher");
     resource.set("CompanyName", "Stably AI");
     resource.set(
         "LegalCopyright",

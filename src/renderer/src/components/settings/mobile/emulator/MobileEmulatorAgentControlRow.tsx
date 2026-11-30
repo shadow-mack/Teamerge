@@ -6,10 +6,10 @@ import { MobileEmulatorExamples } from './MobileEmulatorExamples'
 import { translate } from '@/i18n/i18n'
 
 const EMULATOR_CLI_COMMANDS = [
-  'orca emulator list --json',
-  'orca emulator attach "iPhone 16 Pro" --json',
-  'orca emulator tap 0.5 0.7 --json',
-  'orca emulator type "hello" --json'
+  'teamerge emulator list --json',
+  'teamerge emulator attach "iPhone 16 Pro" --json',
+  'teamerge emulator tap 0.5 0.7 --json',
+  'teamerge emulator type "hello" --json'
 ] as const
 
 export function MobileEmulatorAgentControlRow(): React.JSX.Element {

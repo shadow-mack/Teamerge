@@ -55,7 +55,8 @@ export function SettingsMenuSections({
             label: t('settings.menuScreen.privacyPolicy', 'Privacy Policy'),
             icon: Shield,
             external: true,
-            onPress: () => void openExternal('https://www.onorca.dev/privacy')
+            onPress: () =>
+              void openExternal('https://github.com/shadow-mack/Teamerge/blob/main/docs/privacy.md')
           },
           {
             id: 'support',

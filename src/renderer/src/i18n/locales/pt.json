@@ -743,7 +743,7 @@
       "continueButton": "Continuar sem CLI",
       "title": "CLI do Teamerge indisponível",
       "message": "O Teamerge não conseguiu iniciar seu transporte local de comandos.",
-      "detail": "O Teamerge continuará funcionando, mas comandos como orca status, orca terminal e orquestração ficam indisponíveis nesta sessão.\n\n{{guidance}}\n\nCausa: {{cause}}",
+      "detail": "O Teamerge continuará funcionando, mas comandos como teamerge status, teamerge terminal e orquestração ficam indisponíveis nesta sessão.\n\n{{guidance}}\n\nCausa: {{cause}}",
       "guidance": {
         "permissionDenied": "O Teamerge não conseguiu gravar seu arquivo de runtime. Verifique as permissões da pasta de dados do Teamerge e reinicie.",
         "storageUnavailable": "Seu disco pode estar cheio ou somente leitura. Libere espaço e reinicie o Teamerge.",
@@ -1336,7 +1336,7 @@
         "remoteUnsupported": "Gerencie a identidade do navegador no host remoto com a CLI do Teamerge.",
         "loading": "Carregando…",
         "resetRequired": "Os dados de identidade precisam ser redefinidos explicitamente antes de poderem ser alterados.",
-        "resetRequiredCommand": "Redefina pela linha de comando: orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "Redefina pela linha de comando: teamerge browser identity set --mode <mode> --reset",
         "optionClean": "Limpo",
         "optionCleanTooltip": "Remove os tokens do Teamerge e do Electron para corresponder às sessões importadas do Chrome.",
         "optionNative": "Nativo",
@@ -6031,8 +6031,7 @@
           "installFailureConflictRemedy": "Remova {{value0}} e registre novamente se ele não for mais necessário.",
           "6f894ef9c2": "Mostrar no Finder",
           "cbe55e4d48": "Mostrar no Explorer",
-          "9fd4023db0": "Mostrar no Gerenciador de Arquivos",
-          "outsideOrcaDescription": "Os terminais do Teamerge já têm `orca`. Ative isto para usar `orca` em outros terminais fora do Teamerge."
+          "9fd4023db0": "Mostrar no Gerenciador de Arquivos"
         },
         "GitPane": {
           "895d3f70b8": "gh",
@@ -11456,8 +11455,8 @@
           "automationRunMissing": "Histórico de execução não está mais disponível.",
           "automationAvailabilityUnavailable": "Não foi possível verificar a disponibilidade da automação.",
           "cliHeader": "CLI do Teamerge",
-          "cliCreatedFromAgent": "Criado por um agente via `orca worktree create`",
-          "cliCreatedFromShell": "Criado via `orca worktree create`",
+          "cliCreatedFromAgent": "Criado por um agente via `teamerge worktree create`",
+          "cliCreatedFromShell": "Criado via `teamerge worktree create`",
           "cliStartupAgent": "Iniciado com {{value0}}",
           "cliCreated": "Criado pela CLI do Teamerge",
           "linkedJira": "Jira {{value0}} vinculado"
@@ -15403,7 +15402,6 @@
             "4795ac2d4a": "Tente perguntar:",
             "53905bd076": "Pré-visualização de desenvolvimento: abrindo o terminal de configuração de skills.",
             "1da82af45b": "A CLI do Teamerge precisa de atenção",
-            "ce13a742d0": "`orca` registrado no PATH.",
             "d1a86c7eb5": "Abra as Configurações para concluir a configuração da CLI.",
             "cliInstallFailed": "Não foi possível instalar a CLI do Teamerge.",
             "splitPrPrompt": "“Divida este PR em duas <term>worktrees</term> e crie um PR para cada uma.”"
@@ -18161,7 +18159,7 @@
           },
           "MobileEmulatorAgentSetupGuideSteps": {
             "21f5687c07": "Skill da CLI do Teamerge",
-            "64fb057667": "Ensina aos agentes os comandos orca emulator para esta worktree."
+            "64fb057667": "Ensina aos agentes os comandos teamerge emulator para esta worktree."
           },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "Descartar",
@@ -22879,13 +22877,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "Código de pareamento inválido. Era esperada uma URL orca://pair?... ou dados de pareamento sem URL.",
       "selfPairingCode": "Este código de pareamento é desta própria instância do Teamerge. Gere o código no outro computador.",
-      "managedDeployment": "O Teamerge executa este servidor para você em um host SSH; o pareamento não pode ser substituído nem removido aqui. Para desativá-lo, execute `orca environment stop --environment <name> --yes` ou use Configurações > Teamerge nos seus hosts SSH; se o host não existir mais, execute `orca environment forget --environment <name> --yes`.",
+      "managedDeployment": "O Teamerge executa este servidor para você em um host SSH; o pareamento não pode ser substituído nem removido aqui. Para desativá-lo, execute `teamerge environment stop --environment <name> --yes` ou use Configurações > Teamerge nos seus hosts SSH; se o host não existir mais, execute `teamerge environment forget --environment <name> --yes`.",
       "sshAccessChangePending": "A alteração do acesso SSH deste servidor não foi concluída. Tente novamente ou cancele em Configurações > Servidores Teamerge Remotos > Acesso SSH para servidores pareados antes de substituir o pareamento ou remover o servidor.",
       "sshAccessLinked": "Desvincule o acesso SSH deste servidor em Configurações > Servidores Teamerge Remotos > Acesso SSH para servidores pareados antes de substituir o pareamento ou removê-lo.",
       "alreadyPairedCloudWorkspace": "Este servidor já está pareado como \"{{name}}\". Ele pertence a um espaço de trabalho na nuvem, que o pareia novamente ao ser retomado.",
       "alreadyPairedCloudIdentity": "Este servidor já está pareado como \"{{name}}\". O servidor do espaço de trabalho na nuvem reutiliza a identidade desse servidor, por isso não foi salvo.",
       "alreadyPairedWslHost": "Este servidor já está pareado como \"{{name}}\". O Teamerge o gerencia como um host WSL, por isso o pareamento não pode ser substituído aqui.",
-      "alreadyPairedManagedDeployment": "Este servidor já está pareado como \"{{name}}\". O Teamerge executa este servidor para você em um host SSH; o pareamento não pode ser substituído nem removido aqui. Para desativá-lo, execute `orca environment stop --environment <name> --yes` ou use Configurações > Teamerge nos seus hosts SSH; se o host não existir mais, execute `orca environment forget --environment <name> --yes`.",
+      "alreadyPairedManagedDeployment": "Este servidor já está pareado como \"{{name}}\". O Teamerge executa este servidor para você em um host SSH; o pareamento não pode ser substituído nem removido aqui. Para desativá-lo, execute `teamerge environment stop --environment <name> --yes` ou use Configurações > Teamerge nos seus hosts SSH; se o host não existir mais, execute `teamerge environment forget --environment <name> --yes`.",
       "alreadyPairedSshAccessChangePending": "Este servidor já está pareado como \"{{name}}\". A alteração do acesso SSH deste servidor não foi concluída. Tente novamente ou cancele em Configurações > Servidores Teamerge Remotos > Acesso SSH para servidores pareados antes de substituir o pareamento ou remover o servidor.",
       "alreadyPairedSshAccessLinked": "Este servidor já está pareado como \"{{name}}\". Desvincule o acesso SSH deste servidor em Configurações > Servidores Teamerge Remotos > Acesso SSH para servidores pareados antes de substituir o pareamento ou removê-lo.",
       "alreadyPairedAddAgain": "Este servidor já está pareado como \"{{name}}\". Para atualizar a conexão, adicione-o novamente em Configurações > Servidores Teamerge Remotos.",

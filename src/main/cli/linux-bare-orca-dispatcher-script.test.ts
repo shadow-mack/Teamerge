@@ -79,7 +79,7 @@ function runOrca(
 }
 
 describe.runIf(process.platform !== 'win32')('the bare orca dispatcher as a shell runs it', () => {
-  it("leaves another `orca` on PATH (GNOME's screen reader) to everyone but Teamerge's children", async () => {
+  it("leaves another `teamerge` on PATH (GNOME's screen reader) to everyone but Teamerge's children", async () => {
     const fixture = await makeFixture()
     const binDir = join(fixture.homePath, '.local', 'bin')
 
@@ -121,7 +121,7 @@ describe.runIf(process.platform !== 'win32')('the bare orca dispatcher as a shel
     }
   )
 
-  it('never loops when the only other `orca` is another dispatcher', async () => {
+  it('never loops when the only other `teamerge` is another dispatcher', async () => {
     const fixture = await makeFixture()
     const otherBin = await addSecondDispatcher(fixture)
     await rm(fixture.resourcesPath, { recursive: true, force: true })
@@ -133,7 +133,7 @@ describe.runIf(process.platform !== 'win32')('the bare orca dispatcher as a shel
 })
 
 describe.runIf(process.platform !== 'win32')('removing the bare orca dispatcher', () => {
-  it("removes Teamerge's dispatcher and keeps a user's own `orca`", async () => {
+  it("removes Teamerge's dispatcher and keeps a user's own `teamerge`", async () => {
     const fixture = await makeFixture()
 
     await expect(removeLinuxBareOrcaDispatcher(fixture.homePath)).resolves.toBe(true)

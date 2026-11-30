@@ -561,6 +561,10 @@ module.exports = {
         to: 'bin/orca.exe'
       },
       {
+        from: 'native/windows-cli-launcher/.build/orca.exe',
+        to: 'bin/teamerge.exe'
+      },
+      {
         from: 'native/windows-cli-launcher/.build/orca-administrator-restart.exe',
         to: 'bin/orca-administrator-restart.exe'
       },

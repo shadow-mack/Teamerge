@@ -32,7 +32,7 @@ vi.mock('../runtime-client', async () => {
 import { main } from '../index'
 import { okFixture, queueFixtures } from '../test-fixtures'
 
-describe('orca linear CLI handlers', () => {
+describe('teamerge linear CLI handlers', () => {
   const originalEnv = { ...process.env }
 
   beforeEach(() => {

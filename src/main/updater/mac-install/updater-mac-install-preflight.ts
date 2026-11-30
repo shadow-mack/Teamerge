@@ -31,7 +31,7 @@ export abstract class UpdaterMacInstallPreflight extends UpdaterPackageRecovery 
         version: pendingVersion,
         retryAction: 'install',
         message:
-          'Could not check for other running Teamerge instances. Teamerge remains open. Try again. If the check keeps failing, close the other Teamerge instances and background orca serve servers, then quit Teamerge to let the update install on exit. Reopen Teamerge afterwards.'
+          'Could not check for other running Teamerge instances. Teamerge remains open. Try again. If the check keeps failing, close the other Teamerge instances and background teamerge serve servers, then quit Teamerge to let the update install on exit. Reopen Teamerge afterwards.'
       })
       recordUpdaterLifecycle('macos_running_instances_check_failed')
       return false

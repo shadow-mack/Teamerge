@@ -44,7 +44,7 @@ function electronChild(): void {
   })
 }
 
-describe('orca serve host selection', () => {
+describe('teamerge serve host selection', () => {
   let stderr: string[]
 
   beforeEach(() => {

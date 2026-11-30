@@ -457,7 +457,7 @@
         "remoteUnsupported": "Gérez l'identité du navigateur sur l'hôte distant avec la CLI Teamerge.",
         "loading": "Chargement…",
         "resetRequired": "Les données d'identité doivent être réinitialisées explicitement avant de pouvoir être modifiées.",
-        "resetRequiredCommand": "Réinitialisez-le à partir de la ligne de commande : orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "Réinitialisez-le à partir de la ligne de commande : teamerge browser identity set --mode <mode> --reset",
         "optionClean": "Nettoyé",
         "optionCleanTooltip": "Supprime les jetons Teamerge et Electron pour correspondre aux sessions Chrome importées.",
         "optionNative": "Indigène",
@@ -6280,8 +6280,8 @@
           "automationRunMissing": "L'historique d'exécution n'est plus disponible.",
           "automationAvailabilityUnavailable": "La disponibilité de l'automatisation n'a pas pu être vérifiée.",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "Créé par un agent via `orca worktree create`",
-          "cliCreatedFromShell": "Créé via `orca worktree create`",
+          "cliCreatedFromAgent": "Créé par un agent via `teamerge worktree create`",
+          "cliCreatedFromShell": "Créé via `teamerge worktree create`",
           "cliStartupAgent": "Démarré avec {{value0}}",
           "cliCreated": "Créé par Teamerge CLI",
           "linkedJira": "Lié à Jira {{value0}}",
@@ -7631,8 +7631,7 @@
           "cbe55e4d48": "Afficher dans l'Explorateur",
           "9fd4023db0": "Afficher dans le Gestionnaire de fichiers",
           "installFailureUnknownReason": "Teamerge n'a pas pu terminer l'enregistrement de l'interface CLI et n'a signalé aucune raison.",
-          "installFailureConflictRemedy": "Supprimez {{value0}} s'il n'est plus nécessaire, puis réenregistrez la CLI.",
-          "outsideOrcaDescription": "Les terminaux Teamerge disposent déjà de `orca`. Activez cette option pour utiliser `orca` depuis d'autres terminaux en dehors d'Teamerge."
+          "installFailureConflictRemedy": "Supprimez {{value0}} s'il n'est plus nécessaire, puis réenregistrez la CLI."
         },
         "CliSkillRuntimeSetup": {
           "c47127f222": "WSL par défaut"
@@ -15792,7 +15791,6 @@
             "4795ac2d4a": "Essayez de demander :",
             "53905bd076": "Aperçu de développement : ouverture du terminal de configuration des skills.",
             "1da82af45b": "L'Teamerge CLI requiert votre attention",
-            "ce13a742d0": "`orca` enregistré dans le PATH.",
             "d1a86c7eb5": "Ouvrez les paramètres pour terminer la configuration du CLI.",
             "cliInstallFailed": "Impossible d'installer le CLI Teamerge.",
             "splitPrPrompt": "« Divise cette PR en deux <term>worktrees</term> et crée une PR pour chacun. »"
@@ -20847,7 +20845,7 @@
       "continueButton": "Continuer sans CLI",
       "title": "CLI Teamerge indisponible",
       "message": "Teamerge n'a pas pu démarrer son transport de commandes local.",
-      "detail": "Teamerge continuera de fonctionner, mais les commandes telles que orca status, orca terminal et l'orchestration sont indisponibles pour cette session.\n\n{{guidance}}\n\nCause : {{cause}}",
+      "detail": "Teamerge continuera de fonctionner, mais les commandes telles que teamerge status, teamerge terminal et l'orchestration sont indisponibles pour cette session.\n\n{{guidance}}\n\nCause : {{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge n'a pas pu écrire son fichier runtime. Vérifiez les permissions du dossier de données d'Teamerge, puis redémarrez.",
         "storageUnavailable": "Votre disque est peut-être plein ou en lecture seule. Libérez de l'espace, puis redémarrez Teamerge.",
@@ -22907,13 +22905,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "Code d’appairage invalide. Une URL orca://pair?... ou des données d’appairage brutes sont attendues.",
       "selfPairingCode": "Ce code d’appairage concerne cette instance même d’Teamerge. Générez plutôt le code sur l’autre ordinateur.",
-      "managedDeployment": "Teamerge exécute ce serveur pour vous sur un hôte SSH ; son appairage ne peut être ni remplacé ni supprimé ici. Pour le mettre hors service, exécutez `orca environment stop --environment <name> --yes` ou utilisez Paramètres > Teamerge sur vos hôtes SSH ; si l’hôte n’existe plus, exécutez `orca environment forget --environment <name> --yes`.",
+      "managedDeployment": "Teamerge exécute ce serveur pour vous sur un hôte SSH ; son appairage ne peut être ni remplacé ni supprimé ici. Pour le mettre hors service, exécutez `teamerge environment stop --environment <name> --yes` ou utilisez Paramètres > Teamerge sur vos hôtes SSH ; si l’hôte n’existe plus, exécutez `teamerge environment forget --environment <name> --yes`.",
       "sshAccessChangePending": "La modification de l’accès SSH de ce serveur n’a pas abouti. Réessayez ou annulez-la dans Paramètres > Serveurs Teamerge distants > Accès SSH aux serveurs appairés avant de remplacer son appairage ou de le supprimer.",
       "sshAccessLinked": "Dissociez l’accès SSH de ce serveur dans Paramètres > Serveurs Teamerge distants > Accès SSH aux serveurs appairés avant de remplacer son appairage ou de le supprimer.",
       "alreadyPairedCloudWorkspace": "Ce serveur est déjà appairé sous le nom « {{name}} ». Il appartient à un espace de travail cloud, qui l’appaire à nouveau à chaque reprise.",
       "alreadyPairedCloudIdentity": "Ce serveur est déjà appairé sous le nom « {{name}} ». Le serveur de l’espace de travail cloud réutilise l’identité de ce serveur ; il n’a donc pas été enregistré.",
       "alreadyPairedWslHost": "Ce serveur est déjà appairé sous le nom « {{name}} ». Teamerge le gère comme un hôte WSL ; son appairage ne peut donc pas être remplacé ici.",
-      "alreadyPairedManagedDeployment": "Ce serveur est déjà appairé sous le nom « {{name}} ». Teamerge exécute ce serveur pour vous sur un hôte SSH ; son appairage ne peut être ni remplacé ni supprimé ici. Pour le mettre hors service, exécutez `orca environment stop --environment <name> --yes` ou utilisez Paramètres > Teamerge sur vos hôtes SSH ; si l’hôte n’existe plus, exécutez `orca environment forget --environment <name> --yes`.",
+      "alreadyPairedManagedDeployment": "Ce serveur est déjà appairé sous le nom « {{name}} ». Teamerge exécute ce serveur pour vous sur un hôte SSH ; son appairage ne peut être ni remplacé ni supprimé ici. Pour le mettre hors service, exécutez `teamerge environment stop --environment <name> --yes` ou utilisez Paramètres > Teamerge sur vos hôtes SSH ; si l’hôte n’existe plus, exécutez `teamerge environment forget --environment <name> --yes`.",
       "alreadyPairedSshAccessChangePending": "Ce serveur est déjà appairé sous le nom « {{name}} ». La modification de l’accès SSH de ce serveur n’a pas abouti. Réessayez ou annulez-la dans Paramètres > Serveurs Teamerge distants > Accès SSH aux serveurs appairés avant de remplacer son appairage ou de le supprimer.",
       "alreadyPairedSshAccessLinked": "Ce serveur est déjà appairé sous le nom « {{name}} ». Dissociez l’accès SSH de ce serveur dans Paramètres > Serveurs Teamerge distants > Accès SSH aux serveurs appairés avant de remplacer son appairage ou de le supprimer.",
       "alreadyPairedAddAgain": "Ce serveur est déjà appairé sous le nom « {{name}} ». Pour mettre à jour sa connexion, ajoutez-le à nouveau dans Paramètres > Serveurs Teamerge distants.",

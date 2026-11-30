@@ -46,6 +46,7 @@ function loadSources() {
     schema: 'src/shared/plugins/manifest/plugin-json-schema.ts',
     fieldDocs: 'src/shared/plugins/manifest/plugin-schema-field-docs.ts',
     cli: 'src/cli/specs/plugin.ts',
+    cliAuthoring: 'src/cli/specs/plugin-authoring.ts',
     cliView: 'src/cli/specs/plugin-view.ts',
     themeTokens: 'src/shared/plugins/artifacts/plugin-theme-token-reference-doc.ts'
   })
@@ -406,9 +407,9 @@ function renderManifest({ schema, fieldDocs }) {
   )
 }
 
-function renderCli({ cli, cliView }) {
+function renderCli({ cli, cliAuthoring, cliView }) {
   const specs = [
-    ...cli.PLUGIN_AUTHORING_COMMAND_SPECS,
+    ...cliAuthoring.PLUGIN_AUTHORING_COMMAND_SPECS,
     ...cli.PLUGIN_RUNTIME_COMMAND_SPECS,
     ...cliView.PLUGIN_VIEW_COMMAND_SPECS
   ]

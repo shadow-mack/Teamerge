@@ -237,7 +237,7 @@
         "remoteUnsupported": "Teamerge CLI を使用して、リモートホスト上のブラウザ ID を管理します。",
         "loading": "読み込み中…",
         "resetRequired": "ID データは変更する前に明示的にリセットする必要があります。",
-        "resetRequiredCommand": "コマンドラインからリセットします: orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "コマンドラインからリセットします: teamerge browser identity set --mode <mode> --reset",
         "optionClean": "クリーン",
         "optionCleanTooltip": "インポートされた Chrome セッションと一致するように Teamerge トークンと Electron トークンを削除します。",
         "optionNative": "ネイティブ",
@@ -5781,8 +5781,8 @@
           "copyLinkFailure": "リンクのコピーに失敗しました",
           "issueLinkLabel": "Issue リンク",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "Agent が `orca worktree create` で作成",
-          "cliCreatedFromShell": "`orca worktree create` で作成",
+          "cliCreatedFromAgent": "Agent が `teamerge worktree create` で作成",
+          "cliCreatedFromShell": "`teamerge worktree create` で作成",
           "cliStartupAgent": "{{value0}} で開始",
           "cliCreated": "Teamerge CLI が作成",
           "linkedJira": "リンク済み Jira {{value0}}",
@@ -7115,8 +7115,7 @@
           "cbe55e4d48": "エクスプローラーで表示",
           "9fd4023db0": "ファイルマネージャーで表示",
           "installFailureUnknownReason": "Teamerge は CLI 登録を完了できず、理由を報告しませんでした。",
-          "installFailureConflictRemedy": "{{value0}} を削除して、不要になった場合は再度登録してください。",
-          "outsideOrcaDescription": "Teamerge のターミナルでは `orca` がすでに使えます。Teamerge 以外のターミナルから `orca` を使うにはオンにしてください。"
+          "installFailureConflictRemedy": "{{value0}} を削除して、不要になった場合は再度登録してください。"
         },
         "CliSkillRuntimeSetup": {
           "c47127f222": "WSL のデフォルト"
@@ -9851,7 +9850,7 @@
               "b8ddd13195": "Agent エミュレータ",
               "1ad6fb6230": "デフォルトのデバイス",
               "ac0a985873": "エミュレータスキル",
-              "9353854ff3": "orca emulator",
+              "9353854ff3": "teamerge emulator",
               "d4b7833894": "orca cli",
               "84e5706975": "serve-sim",
               "7c5a8a2bee": "xcode",
@@ -15194,7 +15193,6 @@
             "4795ac2d4a": "尋ねてみてください:",
             "53905bd076": "開発プレビュー: スキル設定ターミナルを開きます。",
             "1da82af45b": "Teamerge CLI には注意が必要です",
-            "ce13a742d0": "orcaをPATHに登録しました。",
             "d1a86c7eb5": "[設定] を開いて CLI セットアップを完了します。",
             "cliInstallFailed": "Teamerge CLI をインストールできませんでした。",
             "splitPrPrompt": "「この PR を 2 つの <term>ワークツリー</term>に分割し、それぞれに PR を作成して。」"
@@ -20254,7 +20252,7 @@
       "continueButton": "CLI なしで続行",
       "title": "Teamerge CLI を利用できません",
       "message": "Teamerge はローカルコマンドの通信経路を開始できませんでした。",
-      "detail": "Teamerge は引き続き使用できますが、このセッションでは orca status や orca terminal などのコマンドとオーケストレーションを利用できません。\n\n{{guidance}}\n\n原因: {{cause}}",
+      "detail": "Teamerge は引き続き使用できますが、このセッションでは teamerge status や teamerge terminal などのコマンドとオーケストレーションを利用できません。\n\n{{guidance}}\n\n原因: {{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge はランタイムファイルを書き込めませんでした。Teamerge のデータフォルダーの権限を確認してから、再起動してください。",
         "storageUnavailable": "ディスクの空き容量がないか、読み取り専用になっている可能性があります。空き容量を確保してから、Teamerge を再起動してください。",
@@ -22225,13 +22223,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "ペアリングコードが無効です。orca://pair?... 形式の URL または生のペアリングデータが必要です。",
       "selfPairingCode": "このペアリングコードは、この Teamerge 自身のものです。もう一方のコンピューターでコードを生成してください。",
-      "managedDeployment": "Teamerge が SSH ホスト上でこのサーバーを実行しているため、ここではペアリングを置き換えたり解除したりできません。廃止するには `orca environment stop --environment <name> --yes` を実行するか、設定 > SSH ホスト上の Teamerge を使用してください。ホストが存在しない場合は `orca environment forget --environment <name> --yes` を実行してください。",
+      "managedDeployment": "Teamerge が SSH ホスト上でこのサーバーを実行しているため、ここではペアリングを置き換えたり解除したりできません。廃止するには `teamerge environment stop --environment <name> --yes` を実行するか、設定 > SSH ホスト上の Teamerge を使用してください。ホストが存在しない場合は `teamerge environment forget --environment <name> --yes` を実行してください。",
       "sshAccessChangePending": "このサーバーの SSH アクセスの変更が完了しませんでした。ペアリングの置き換えやサーバーの削除を行う前に、設定 > リモート Teamerge サーバー > ペアリング済みサーバーの SSH アクセスで再試行するかキャンセルしてください。",
       "sshAccessLinked": "設定 > リモート Teamerge サーバー > ペアリング済みサーバーの SSH アクセスでこのサーバーの SSH アクセスのリンクを解除してから、ペアリングを置き換えるかサーバーを削除してください。",
       "alreadyPairedCloudWorkspace": "このサーバーはすでに「{{name}}」としてペアリングされています。クラウドワークスペースに属しており、ワークスペースの再開時に再びペアリングされます。",
       "alreadyPairedCloudIdentity": "このサーバーはすでに「{{name}}」としてペアリングされています。クラウドワークスペースのサーバーがそのサーバーの識別情報を再利用しているため、保存されませんでした。",
       "alreadyPairedWslHost": "このサーバーはすでに「{{name}}」としてペアリングされています。Teamerge が WSL ホストとして管理しているため、ここではペアリングを置き換えられません。",
-      "alreadyPairedManagedDeployment": "このサーバーはすでに「{{name}}」としてペアリングされています。Teamerge が SSH ホスト上でこのサーバーを実行しているため、ここではペアリングを置き換えたり解除したりできません。廃止するには `orca environment stop --environment <name> --yes` を実行するか、設定 > SSH ホスト上の Teamerge を使用してください。ホストが存在しない場合は `orca environment forget --environment <name> --yes` を実行してください。",
+      "alreadyPairedManagedDeployment": "このサーバーはすでに「{{name}}」としてペアリングされています。Teamerge が SSH ホスト上でこのサーバーを実行しているため、ここではペアリングを置き換えたり解除したりできません。廃止するには `teamerge environment stop --environment <name> --yes` を実行するか、設定 > SSH ホスト上の Teamerge を使用してください。ホストが存在しない場合は `teamerge environment forget --environment <name> --yes` を実行してください。",
       "alreadyPairedSshAccessChangePending": "このサーバーはすでに「{{name}}」としてペアリングされています。このサーバーの SSH アクセスの変更が完了しませんでした。ペアリングの置き換えやサーバーの削除を行う前に、設定 > リモート Teamerge サーバー > ペアリング済みサーバーの SSH アクセスで再試行するかキャンセルしてください。",
       "alreadyPairedSshAccessLinked": "このサーバーはすでに「{{name}}」としてペアリングされています。設定 > リモート Teamerge サーバー > ペアリング済みサーバーの SSH アクセスでこのサーバーの SSH アクセスのリンクを解除してから、ペアリングを置き換えるかサーバーを削除してください。",
       "alreadyPairedAddAgain": "このサーバーはすでに「{{name}}」としてペアリングされています。接続情報を更新するには、設定 > リモート Teamerge サーバーで再度追加してください。",

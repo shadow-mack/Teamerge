@@ -123,7 +123,7 @@ it.each(['Stop', 'close'] as const)(
 
 const ownPermission = (toolCallId: string) => ({
   sessionId: PROVIDER_SESSION,
-  toolCall: { toolCallId, title: 'orca worktree set --unread' },
+  toolCall: { toolCallId, title: 'teamerge worktree set --unread' },
   options: [{ optionId: 'allow', name: 'Allow', kind: 'allow_once' }]
 })
 

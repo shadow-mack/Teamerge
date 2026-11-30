@@ -19,9 +19,9 @@ async function hookPlugin(): Promise<string> {
   return dir
 }
 
-describe('orca plugin create --template hook', () => {
+describe('teamerge plugin create --template hook', () => {
   it(
-    "passes its own worker test under `orca plugin test` on Teamerge's runtime",
+    "passes its own worker test under `teamerge plugin test` on Teamerge's runtime",
     async () => {
       const dir = await hookPlugin()
       const files = await findPluginTestFiles(dir)

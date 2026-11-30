@@ -7,7 +7,7 @@ export function createTerminalRevealWarning(handle: string, error?: unknown): st
       : ''
   return [
     `Terminal ${handle} is running, but Teamerge could not make it discoverable.${reason}`,
-    `Run \`orca terminal focus --terminal ${handle}\` to reveal and focus it.`
+    `Run \`teamerge terminal focus --terminal ${handle}\` to reveal and focus it.`
   ].join(' ')
 }
 

@@ -49,7 +49,7 @@ export async function firePluginDevHook(input: {
   )
   if (isInvalidDiscoveredPlugin(plugin) || !service.eventDelivery.isRuntimeApproved(plugin)) {
     throw refuse(`${plugin.pluginKey} is not a valid, approved and enabled plugin.`, [
-      'Run `orca plugin dev load <dir>` and approve it with `--approve`.'
+      'Run `teamerge plugin dev load <dir>` and approve it with `--approve`.'
     ])
   }
   if (!plugin.manifest.main || !plugin.manifest.contributes.hooks.some((h) => h.event === event)) {

@@ -20,15 +20,8 @@ fi
 
 CONTENTS="$APP_PATH/Contents"
 ELECTRON="$CONTENTS/MacOS/Teamerge"
-# Team commands run the standalone teamerge bundle; every other command goes to the workspace CLI.
-case "${1-}" in
-	context | why | risk | claim | release | claims | check-edit | install-hooks | send | inbox | relay | whoami | team | "" | help | -h | --help)
-		CLI="$CONTENTS/Resources/app.asar.unpacked/out/teamerge/teamerge.cjs"
-		;;
-	*)
-		CLI="$CONTENTS/Resources/app.asar.unpacked/out/cli/index.js"
-		;;
-esac
+# The workspace CLI hands team commands to the bundled teamerge CLI.
+CLI="$CONTENTS/Resources/app.asar.unpacked/out/cli/index.js"
 
 export ORCA_NODE_OPTIONS="${NODE_OPTIONS-}"
 export ORCA_NODE_REPL_EXTERNAL_MODULE="${NODE_REPL_EXTERNAL_MODULE-}"

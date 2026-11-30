@@ -31,7 +31,7 @@ export function agentReferenceToken(reference: OrchestrationAgentReference): str
 
 /** The routing line a sent message ends with, one per mentioned agent. */
 export function agentReferenceNote(label: string, address: string): string {
-  return `[Teamerge agent "${label}": ${address} — message it with orca orchestration send --to ${address}]`
+  return `[Teamerge agent "${label}": ${address} — message it with teamerge orchestration send --to ${address}]`
 }
 
 export function terminalAgentReference(reference: OrchestrationAgentReference): string | null {

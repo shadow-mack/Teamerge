@@ -10,9 +10,9 @@ Choose the executable once and reuse it for every later command:
   for managed WSL sessions.
 - Otherwise, in a dev checkout whose session exposes `ORCA_DEV_REPO_ROOT`, use `orca-dev`.
 - Otherwise, on Linux outside a Teamerge-managed terminal, use `orca-ide`. Never run bare
-  `orca` there — outside Teamerge's terminals it normally resolves to the
+  `teamerge` there — outside Teamerge's terminals it normally resolves to the
   GNOME Teamerge screen reader (`/usr/bin/orca`) and starts speech on the user's machine.
-- Otherwise, use `orca`.
+- Otherwise, use `teamerge`.
 
 Below, `ORCA` is a placeholder for the executable you resolved. Substitute it before
 running anything; do not create a shell variable or run `ORCA` literally. This works the

@@ -30,7 +30,7 @@ describe('ambiguous selector recovery', () => {
 
     expect(output).toContain('More than one project matches --repo "app"')
     expect(output).toContain('id:<repo-id> or path:<absolute-path>')
-    expect(output).toContain('orca repo list --json')
+    expect(output).toContain('teamerge repo list --json')
   })
 
   it('carries the ambiguous --worktree value into the --json failure envelope', () => {
@@ -54,7 +54,7 @@ describe('ambiguous selector recovery', () => {
       error: {
         data: {
           nextSteps: expect.arrayContaining([
-            'List the exact values with `orca worktree list --json`.'
+            'List the exact values with `teamerge worktree list --json`.'
           ])
         }
       }
@@ -69,7 +69,7 @@ describe('ambiguous selector recovery', () => {
       remoteServerSelected: true
     })
 
-    expect(output).toContain('`orca repo list --json`, passing the same server flag')
+    expect(output).toContain('`teamerge repo list --json`, passing the same server flag')
   })
 
   it('stays silent when no selector flag was passed', () => {
@@ -166,13 +166,13 @@ describe('CLI error recovery', () => {
   it('prints did-you-mean next steps for an unknown-command error carrying data', () => {
     const error = new RuntimeClientError('invalid_argument', 'Unknown command: worktree remov', {
       suggestions: ['worktree rm'],
-      nextSteps: ['Did you mean: orca worktree rm']
+      nextSteps: ['Did you mean: teamerge worktree rm']
     })
 
     const output = formatCliError(error)
 
     expect(output).toContain('Unknown command: worktree remov')
-    expect(output).toContain('Next step: Did you mean: orca worktree rm')
+    expect(output).toContain('Next step: Did you mean: teamerge worktree rm')
   })
 
   it('prefers structured recovery over generic computer hints in text output', () => {
@@ -227,7 +227,7 @@ describe('CLI error recovery', () => {
         message: 'computer sidecar exited with code 1',
         data: {
           nextSteps: [
-            'Run `orca computer capabilities --json` to confirm the provider is available before retrying.'
+            'Run `teamerge computer capabilities --json` to confirm the provider is available before retrying.'
           ]
         }
       },
@@ -291,7 +291,7 @@ describe('CLI error recovery', () => {
     const message = 'Could not connect to the running Teamerge app.'
 
     expect(formatCliError(new RuntimeClientError('runtime_unavailable', message))).toBe(
-      `${message}\nTeamerge is not running. Run 'orca open' first.`
+      `${message}\nTeamerge is not running. Run 'teamerge open' first.`
     )
   })
 
@@ -308,7 +308,7 @@ describe('CLI error recovery', () => {
     })
 
     expect(formatCliError(error)).toBe(
-      `${message}\nTeamerge is not running. Run 'orca open' first.`
+      `${message}\nTeamerge is not running. Run 'teamerge open' first.`
     )
   })
 

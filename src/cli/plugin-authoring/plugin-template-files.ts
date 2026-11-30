@@ -50,8 +50,8 @@ ${body}
 ## Develop
 
 \`\`\`sh
-orca plugin validate .
-orca plugin dev watch .    # loads this folder into Teamerge and prints its logs and reloads; Ctrl-C unloads it
+teamerge plugin validate .
+teamerge plugin dev watch .    # loads this folder into Teamerge and prints its logs and reloads; Ctrl-C unloads it
 \`\`\`
 
 Teamerge names the publisher after where the plugin is installed from: the GitHub or GitLab owner of

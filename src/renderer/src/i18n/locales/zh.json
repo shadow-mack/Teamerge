@@ -237,7 +237,7 @@
         "remoteUnsupported": "使用 Teamerge CLI 管理远程主机上的浏览器身份。",
         "loading": "加载中…",
         "resetRequired": "身份数据必须在更改之前显式重置。",
-        "resetRequiredCommand": "从命令行重置它：orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "从命令行重置它：teamerge browser identity set --mode <mode> --reset",
         "optionClean": "已清理",
         "optionCleanTooltip": "删除 Teamerge 和 Electron 令牌以匹配导入的 Chrome 会话。",
         "optionNative": "原生",
@@ -5781,8 +5781,8 @@
           "copyLinkFailure": "复制链接失败",
           "issueLinkLabel": "议题链接",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "由智能体通过 `orca worktree create` 创建",
-          "cliCreatedFromShell": "通过 `orca worktree create` 创建",
+          "cliCreatedFromAgent": "由智能体通过 `teamerge worktree create` 创建",
+          "cliCreatedFromShell": "通过 `teamerge worktree create` 创建",
           "cliStartupAgent": "Started with {{value0}}",
           "cliCreated": "由 Teamerge CLI 创建",
           "linkedJira": "已关联 Jira {{value0}}",
@@ -7115,8 +7115,7 @@
           "cbe55e4d48": "在资源管理器中显示",
           "9fd4023db0": "在文件管理器中显示",
           "installFailureUnknownReason": "Teamerge 无法完成 CLI 注册，且未报告任何原因。",
-          "installFailureConflictRemedy": "删除 {{value0}} 并在不再需要时重新注册。",
-          "outsideOrcaDescription": "Teamerge 终端已内置 `orca`。开启后可在 Teamerge 以外的其他终端中使用 `orca`。"
+          "installFailureConflictRemedy": "删除 {{value0}} 并在不再需要时重新注册。"
         },
         "CliSkillRuntimeSetup": {
           "c47127f222": "WSL 默认值"
@@ -15194,7 +15193,6 @@
             "4795ac2d4a": "尝试询问：",
             "53905bd076": "开发预览：打开技能设置终端。",
             "1da82af45b": "Teamerge CLI 需要注意",
-            "ce13a742d0": "在 PATH 中注册了 `orca`。",
             "d1a86c7eb5": "打开“设置”以完成 CLI 设置。",
             "cliInstallFailed": "无法安装 Teamerge CLI。",
             "splitPrPrompt": "“将此 PR 拆分到两个<term>工作树</term>，并分别创建 PR。”"
@@ -20257,7 +20255,7 @@
       "continueButton": "不使用 CLI 继续",
       "title": "Teamerge CLI 不可用",
       "message": "Teamerge 无法启动其本地命令传输通道。",
-      "detail": "Teamerge 仍可正常工作，但本会话中 orca status、orca terminal 和编排等命令不可用。\n\n{{guidance}}\n\n原因：{{cause}}",
+      "detail": "Teamerge 仍可正常工作，但本会话中 teamerge status、teamerge terminal 和编排等命令不可用。\n\n{{guidance}}\n\n原因：{{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge 无法写入其运行时文件。请检查 Teamerge 数据文件夹的权限，然后重启。",
         "storageUnavailable": "磁盘可能已满或为只读。请释放空间，然后重启 Teamerge。",
@@ -22228,13 +22226,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "配对码无效。需要 orca://pair?... URL 或原始配对数据。",
       "selfPairingCode": "这是当前 Teamerge 的配对码。请改在另一台计算机上生成配对码。",
-      "managedDeployment": "Teamerge 为你在 SSH 主机上运行此服务器；无法在此替换或移除其配对。要停用它，请运行 `orca environment stop --environment <name> --yes`，或前往设置 > SSH 主机上的 Teamerge；如果主机已不存在，请运行 `orca environment forget --environment <name> --yes`。",
+      "managedDeployment": "Teamerge 为你在 SSH 主机上运行此服务器；无法在此替换或移除其配对。要停用它，请运行 `teamerge environment stop --environment <name> --yes`，或前往设置 > SSH 主机上的 Teamerge；如果主机已不存在，请运行 `teamerge environment forget --environment <name> --yes`。",
       "sshAccessChangePending": "此服务器的 SSH 访问更改未完成。替换配对或移除此服务器之前，请在设置 > 远程 Teamerge 服务器 > 已配对服务器的 SSH 访问下重试或取消更改。",
       "sshAccessLinked": "替换配对或移除此服务器之前，请在设置 > 远程 Teamerge 服务器 > 已配对服务器的 SSH 访问下解除此服务器的 SSH 访问关联。",
       "alreadyPairedCloudWorkspace": "此服务器已作为“{{name}}”配对。它属于一个云工作区，该工作区恢复运行时会再次与其配对。",
       "alreadyPairedCloudIdentity": "此服务器已作为“{{name}}”配对。云工作区的服务器复用了该服务器的身份，因此未保存。",
       "alreadyPairedWslHost": "此服务器已作为“{{name}}”配对。Teamerge 将其作为 WSL 主机管理，因此无法在此替换其配对。",
-      "alreadyPairedManagedDeployment": "此服务器已作为“{{name}}”配对。Teamerge 为你在 SSH 主机上运行此服务器；无法在此替换或移除其配对。要停用它，请运行 `orca environment stop --environment <name> --yes`，或前往设置 > SSH 主机上的 Teamerge；如果主机已不存在，请运行 `orca environment forget --environment <name> --yes`。",
+      "alreadyPairedManagedDeployment": "此服务器已作为“{{name}}”配对。Teamerge 为你在 SSH 主机上运行此服务器；无法在此替换或移除其配对。要停用它，请运行 `teamerge environment stop --environment <name> --yes`，或前往设置 > SSH 主机上的 Teamerge；如果主机已不存在，请运行 `teamerge environment forget --environment <name> --yes`。",
       "alreadyPairedSshAccessChangePending": "此服务器已作为“{{name}}”配对。此服务器的 SSH 访问更改未完成。替换配对或移除此服务器之前，请在设置 > 远程 Teamerge 服务器 > 已配对服务器的 SSH 访问下重试或取消更改。",
       "alreadyPairedSshAccessLinked": "此服务器已作为“{{name}}”配对。替换配对或移除此服务器之前，请在设置 > 远程 Teamerge 服务器 > 已配对服务器的 SSH 访问下解除此服务器的 SSH 访问关联。",
       "alreadyPairedAddAgain": "此服务器已作为“{{name}}”配对。要更新其连接，请在设置 > 远程 Teamerge 服务器下重新添加。",

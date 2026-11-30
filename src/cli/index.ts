@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import { spawnProcess } from '@orca/process-host'
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import {
   findCommandSpec,
   isCommandGroup,
@@ -29,6 +32,42 @@ export { buildCurrentWorktreeSelector, normalizeWorktreeSelector } from './selec
 
 const COMMAND_PATHS = COMMAND_SPECS.flatMap((spec) => specPaths(spec))
 
+// Team coordination lives in the standalone teamerge bundle built beside this CLI.
+const TEAM_COMMANDS = new Set([
+  'context',
+  'why',
+  'risk',
+  'claim',
+  'release',
+  'claims',
+  'check-edit',
+  'install-hooks',
+  'send',
+  'inbox',
+  'relay',
+  'whoami',
+  'team'
+])
+
+async function runTeamCommand(argv: string[]): Promise<void> {
+  const script = join(__dirname, '..', 'teamerge', 'teamerge.cjs')
+  if (!existsSync(script)) {
+    process.stderr.write('Team commands are not available in this build of Teamerge.\n')
+    process.exitCode = 1
+    return
+  }
+  const child = spawnProcess({
+    program: process.execPath,
+    args: [script, ...argv],
+    stdio: 'inherit',
+    env: process.env
+  })
+  process.exitCode = await new Promise<number>((resolve) => {
+    child.once('error', () => resolve(1))
+    child.once('exit', (code) => resolve(code ?? 1))
+  })
+}
+
 // Defer the runtime graph until after help and validation; await it to keep ctx.client synchronous.
 async function loadRuntimeClientClass(): Promise<typeof RuntimeClient> {
   return (await import('./runtime-client.js')).RuntimeClient
@@ -53,6 +92,10 @@ export async function main(
       return
     }
     process.stdout.write(`${version}\n`)
+    return
+  }
+  if (argv[0] && TEAM_COMMANDS.has(argv[0])) {
+    await runTeamCommand(argv)
     return
   }
   if (argv[0] === 'agent-teams-tmux') {

@@ -204,7 +204,7 @@ describe('cwd workspace ownership at the real CLI boundary', () => {
               expect(advice).not.toContain('--parent-worktree')
             }
             expect(output).not.toContain('No Teamerge workspace matched')
-            expect(output).not.toContain('orca repo list')
+            expect(output).not.toContain('teamerge repo list')
             expect(
               callMock.mock.calls.map(([method]) => method),
               JSON.stringify(args)
