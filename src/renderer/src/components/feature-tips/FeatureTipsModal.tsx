@@ -215,7 +215,7 @@ export default function FeatureTipsModal(): JSX.Element | null {
             toast.success(
               translate(
                 'auto.components.feature.tips.FeatureTipsModal.ce13a742d0',
-                'Registered `teamerge` in PATH.'
+                'Registered the Teamerge CLI in PATH.'
               )
             )
             setSkillTerminalOpen(true)

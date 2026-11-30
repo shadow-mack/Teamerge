@@ -7728,7 +7728,6 @@
           "5dae812f50": "Yenile",
           "52e640f3a0": "CLI durumunu yenile",
           "38edbb5721": "Kabuk komutu",
-          "outsideOrcaDescription": "Teamerge terminallerinde `teamerge` zaten kullanılabilir. `teamerge` komutunu Teamerge dışındaki terminallerde kullanmak için bunu açın.",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "`{{value0}}` PATH'ten kaldırılamadı.",
           "af5540930c": "`{{value0}}` PATH'ten kaldırıldı.",
@@ -15840,7 +15839,6 @@
             "4795ac2d4a": "Şunu sormayı deneyin:",
             "53905bd076": "Geliştirme önizlemesi: beceri kurulum terminali açılıyor.",
             "1da82af45b": "Teamerge CLI dikkat gerektiriyor",
-            "ce13a742d0": "`teamerge` PATH'e kaydedildi.",
             "d1a86c7eb5": "CLI kurulumunu tamamlamak için Ayarlar'ı açın.",
             "cliInstallFailed": "Teamerge CLI kurulamadı.",
             "splitPrPrompt": "“Bu PR'ı iki <term>worktree</term>'ye böl ve her biri için bir PR oluştur.”"

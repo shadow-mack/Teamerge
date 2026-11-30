@@ -7565,7 +7565,6 @@
           "5dae812f50": "重新整理",
           "52e640f3a0": "重新整理 CLI 狀態",
           "38edbb5721": "Shell 命令",
-          "outsideOrcaDescription": "Teamerge 終端機已內建 `teamerge`。開啟後可在 Teamerge 以外的其他終端機中使用 `teamerge`。",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "無法從 PATH 中刪除 `{{value0}}`。",
           "af5540930c": "已從 PATH 中刪除 `{{value0}}`。",
@@ -15642,7 +15641,6 @@
             "4795ac2d4a": "嘗試詢問：",
             "53905bd076": "開發預覽：開啟技能設定終端機。",
             "1da82af45b": "Teamerge CLI 需要注意",
-            "ce13a742d0": "在 PATH 中註冊了 `teamerge`。",
             "d1a86c7eb5": "開啟「設定」以完成 CLI 設定。",
             "cliInstallFailed": "Teamerge CLI 安裝失敗。",
             "splitPrPrompt": "「將這個 PR 拆分到兩個<term>工作樹</term>，並各自建立 PR。」"

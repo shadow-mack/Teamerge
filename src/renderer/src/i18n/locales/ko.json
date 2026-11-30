@@ -7115,8 +7115,7 @@
           "cbe55e4d48": "탐색기에서 보기",
           "9fd4023db0": "파일 관리자에서 보기",
           "installFailureUnknownReason": "Teamerge가 CLI 등록을 완료하지 못했고 이유를 보고하지 않았습니다.",
-          "installFailureConflictRemedy": "{{value0}}이(가) 더 이상 필요하지 않다면 제거한 뒤 다시 등록하세요.",
-          "outsideOrcaDescription": "Teamerge 터미널에서는 이미 `teamerge`를 쓸 수 있습니다. Teamerge 밖의 다른 터미널에서 `teamerge`를 쓰려면 켜세요."
+          "installFailureConflictRemedy": "{{value0}}이(가) 더 이상 필요하지 않다면 제거한 뒤 다시 등록하세요."
         },
         "CliSkillRuntimeSetup": {
           "c47127f222": "WSL 기본값"
@@ -15194,7 +15193,6 @@
             "4795ac2d4a": "다음과 같이 질문해 보세요.",
             "53905bd076": "개발 미리보기: 스킬 설정 terminal 열기.",
             "1da82af45b": "Teamerge CLI에 주의가 필요합니다",
-            "ce13a742d0": "PATH에 'orca'를 등록했습니다.",
             "d1a86c7eb5": "설정을 열어 CLI 설정을 완료하세요.",
             "cliInstallFailed": "Teamerge CLI를 설치하지 못했습니다.",
             "splitPrPrompt": "“이 PR을 두 개의 <term>작업 트리</term>로 나누고 각각 PR을 만들어 줘.”"

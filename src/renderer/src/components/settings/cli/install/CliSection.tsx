@@ -158,7 +158,7 @@ export function CliSection({
         <p className="text-xs text-muted-foreground">
           {translate(
             'auto.components.settings.CliSection.outsideOrcaDescription',
-            'Teamerge terminals already have `teamerge`. Turn this on to use `teamerge` from other terminals outside Teamerge.'
+            'Teamerge terminals already have the Teamerge CLI. Turn this on to use it from other terminals too.'
           )}
         </p>
       </div>

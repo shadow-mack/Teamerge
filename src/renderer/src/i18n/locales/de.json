@@ -7742,7 +7742,6 @@
           "5dae812f50": "Aktualisieren",
           "52e640f3a0": "CLI-Status aktualisieren",
           "38edbb5721": "Shell-Befehl",
-          "outsideOrcaDescription": "In Teamerge-Terminals ist `teamerge` bereits verfügbar. Diese Option aktivieren, um `teamerge` auch in Terminals außerhalb von Teamerge zu verwenden.",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "`{{value0}}` konnte nicht aus PATH entfernt werden.",
           "af5540930c": "`{{value0}}` aus PATH entfernt.",
@@ -15854,7 +15853,6 @@
             "4795ac2d4a": "Beispielanfragen:",
             "53905bd076": "Entwicklungsvorschau: Das Terminal zur Skill-Einrichtung wird geöffnet.",
             "1da82af45b": "Bei der Teamerge CLI besteht Handlungsbedarf",
-            "ce13a742d0": "`teamerge` wurde in PATH registriert.",
             "d1a86c7eb5": "Einstellungen öffnen, um die CLI-Einrichtung abzuschließen.",
             "cliInstallFailed": "Teamerge CLI konnte nicht installiert werden.",
             "splitPrPrompt": "„Teile diesen PR auf zwei <term>Worktrees</term> auf und erstelle für jeden einen PR.“"
