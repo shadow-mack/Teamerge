@@ -32,7 +32,12 @@ export async function prepareReleaseSnapshotSource(
     const missing = await missingObjects()
     if (missing.length !== 0) {
       const remotes = await git(['config', '--get-regexp', '^remote[.].*[.]promisor$'])
-      const remote = /^remote\.(.+)\.promisor (?:true|1)$/m.exec(remotes)?.[1]
+      const promisors = [...remotes.matchAll(/^remote\.(.+)\.promisor (?:true|1)$/gm)].map(
+        (match) => match[1]
+      )
+      // CI fetches upstream release snapshots through a dedicated promisor remote.
+      const preferred = process.env.ORCA_CROSS_VERSION_PROMISOR_REMOTE
+      const remote = preferred && promisors.includes(preferred) ? preferred : promisors[0]
       if (!remote) {
         throw new Error('Missing snapshot objects without a promisor remote')
       }

@@ -41,18 +41,18 @@ async function openDemoPanel(page: Page): Promise<void> {
       state.toggleRightSidebar()
     }
   })
-  const panelButton = page.getByRole('button', { name: 'Hello Teamerge', exact: true })
+  const panelButton = page.getByRole('button', { name: 'Hello Orca', exact: true })
   await expect(panelButton).toBeVisible({ timeout: 15_000 })
   await panelButton.click()
-  const guest = pluginGuest(page, 'Hello Teamerge')
+  const guest = pluginGuest(page, 'Hello Orca')
   await expect(guest).toBeVisible({ timeout: 15_000 })
-  await expect.poll(() => readDemoHeading(page)).toBe('Hello Teamerge 👋')
+  await expect.poll(() => readDemoHeading(page)).toBe('Hello Orca 👋')
   expect(await readGuestCsp(guest)).toMatch(/default-src 'self'.*connect-src 'self' data: blob:/)
 }
 
 function readDemoHeading(page: Page): Promise<string | null> {
   return readInGuest<string | null>(
-    pluginGuest(page, 'Hello Teamerge'),
+    pluginGuest(page, 'Hello Orca'),
     `document.querySelector('h1')?.textContent ?? null`
   )
 }
@@ -184,10 +184,10 @@ test('runs hello-orca panel, command, and event behind visible consent', async (
 
     const panelPath = join(pluginRoot, 'panel.html')
     const panelHtml = await readFile(panelPath, 'utf8')
-    await writeFile(panelPath, panelHtml.replace('Hello Teamerge 👋', 'Hello Teamerge reloaded'))
+    await writeFile(panelPath, panelHtml.replace('Hello Orca 👋', 'Hello Orca reloaded'))
     await expect
       .poll(() => readDemoHeading(orcaPage), { timeout: 15_000 })
-      .toBe('Hello Teamerge reloaded')
+      .toBe('Hello Orca reloaded')
 
     createdWorktreeId = await createWorktree(orcaPage, `plugin-event-${Date.now()}`)
     await expect

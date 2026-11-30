@@ -1004,8 +1004,10 @@ jobs:
       # Releases after the fork (v1.4.251) are not Teamerge's to stay compatible with.
       - name: Fetch upstream release tags up to the fork point
         run: |
-          git fetch --no-tags --filter=blob:none https://github.com/stablyai/orca.git '+refs/tags/v*:refs/tags/v*'
+          git remote add upstream https://github.com/stablyai/orca.git
+          git fetch --no-tags --filter=blob:none upstream '+refs/tags/v*:refs/tags/v*'
           git tag -l 'v[0-9]*' | sort -V | sed -n '/^v1\.4\.251$/,$p' | tail -n +2 | xargs -r git tag -d >/dev/null
+          echo "ORCA_CROSS_VERSION_PROMISOR_REMOTE=upstream" >> "$GITHUB_ENV"
 
       - uses: ./.github/actions/install-node-dependencies
         with:

@@ -80,7 +80,7 @@ describe('prepareLocalWorktreeRootForRepo', () => {
 
       expect(getWslHomeMock).not.toHaveBeenCalled()
       expect(mkdirMock).toHaveBeenCalledWith(
-        '\\\\wsl.localhost\\Ubuntu\\home\\jin\\teamerge\\workspaces',
+        '\\\\wsl.localhost\\Ubuntu\\home\\jin\\orca\\workspaces',
         { recursive: true }
       )
     } finally {
