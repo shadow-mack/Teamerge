@@ -20,7 +20,7 @@ describe('submitConnectionDiagnostics', () => {
         { report: 'report', appVersion: '0.0.47', platform: 'ios' },
         fetchImpl
       )
-    ).resolves.toEqual({ ok: false, error: 'Sending diagnostics is not set up in this build.' })
+    ).resolves.toEqual({ ok: false, error: 'not_configured' })
     expect(fetchImpl).not.toHaveBeenCalled()
   })
 

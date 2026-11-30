@@ -19,7 +19,7 @@ export async function submitConnectionDiagnostics(
   // Opt-in, like desktop feedback: nothing leaves the phone unless the build names a service.
   const endpoint = process.env.EXPO_PUBLIC_TEAMERGE_FEEDBACK_URL?.trim()
   if (!endpoint) {
-    return { ok: false, error: 'Sending diagnostics is not set up in this build.' }
+    return { ok: false, error: 'not_configured' }
   }
   const report = boundConnectionDiagnosticsReport(submission.report)
   const controller = new AbortController()

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { spawnSync } from 'node:child_process'
+import { spawnProcess } from '@orca/process-host'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import {
@@ -49,18 +49,23 @@ const TEAM_COMMANDS = new Set([
   'team'
 ])
 
-function runTeamCommand(argv: string[]): void {
+async function runTeamCommand(argv: string[]): Promise<void> {
   const script = join(__dirname, '..', 'teamerge', 'teamerge.cjs')
   if (!existsSync(script)) {
     process.stderr.write('Team commands are not available in this build of Teamerge.\n')
     process.exitCode = 1
     return
   }
-  const child = spawnSync(process.execPath, [script, ...argv], {
+  const child = spawnProcess({
+    program: process.execPath,
+    args: [script, ...argv],
     stdio: 'inherit',
     env: process.env
   })
-  process.exitCode = child.status ?? 1
+  process.exitCode = await new Promise<number>((resolve) => {
+    child.once('error', () => resolve(1))
+    child.once('exit', (code) => resolve(code ?? 1))
+  })
 }
 
 // Defer the runtime graph until after help and validation; await it to keep ctx.client synchronous.
@@ -90,7 +95,7 @@ export async function main(
     return
   }
   if (argv[0] && TEAM_COMMANDS.has(argv[0])) {
-    runTeamCommand(argv)
+    await runTeamCommand(argv)
     return
   }
   if (argv[0] === 'agent-teams-tmux') {
