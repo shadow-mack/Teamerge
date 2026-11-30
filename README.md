@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="brand/app-icon.svg" alt="" width="96" /><br />
+  <img src="resources/brand/app-icon.svg" alt="" width="96" /><br />
   Teamerge
 </h1>
 

@@ -187,6 +187,21 @@
       "ordinal": 64,
       "value": true
     },
+    "452e0497a8e4": {
+      "name": "jiraConnection",
+      "ordinal": 65,
+      "value": {
+        "connected": false,
+        "credentialError": {
+          "$rpc": "null"
+        },
+        "selection": {
+          "$rpc": "null"
+        },
+        "sites": [],
+        "unavailableReason": "Update Teamerge desktop to browse Jira on mobile."
+      }
+    },
     "45cfb5ee97ea": {
       "name": "pendingHostedMerge",
       "ordinal": 25,
@@ -383,21 +398,6 @@
       "ordinal": 20,
       "value": {
         "$rpc": "null"
-      }
-    },
-    "72f6ef3cbb28": {
-      "name": "jiraConnection",
-      "ordinal": 65,
-      "value": {
-        "connected": false,
-        "credentialError": {
-          "$rpc": "null"
-        },
-        "selection": {
-          "$rpc": "null"
-        },
-        "sites": [],
-        "unavailableReason": "Update Teamerge desktop to browse Jira on mobile."
       }
     },
     "756c11d6e5bc": {
@@ -1289,7 +1289,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1369,7 +1369,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1449,7 +1449,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1529,7 +1529,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1609,7 +1609,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1689,7 +1689,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1769,7 +1769,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1849,7 +1849,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -1929,7 +1929,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       },
@@ -2009,7 +2009,7 @@
             "2d9ce55cc13a",
             "5886b76643d9",
             "430c28cba43c",
-            "72f6ef3cbb28"
+            "452e0497a8e4"
           ]
         }
       }

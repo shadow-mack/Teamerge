@@ -70,15 +70,6 @@
         "startedAt": 0
       }
     },
-    "14804a5e414f": {
-      "status": "fulfilled",
-      "startedAt": 0,
-      "settledAt": 0,
-      "value": {
-        "kind": "unavailable",
-        "message": "Update Teamerge desktop to review changes on mobile."
-      }
-    },
     "15f193a5a1c7": {
       "name": "git.branchCompare#1",
       "ordinal": 9,
@@ -184,6 +175,14 @@
         "isRpcDeliveryUnknown": false
       }
     },
+    "44b47b462963": {
+      "branchCompare": "unloaded",
+      "diff": "unloaded",
+      "snapshot": {
+        "kind": "unavailable",
+        "message": "Update Teamerge desktop to review changes on mobile."
+      }
+    },
     "45d1ea7c0b42": {
       "name": "git.status#1",
       "ordinal": 1,
@@ -223,14 +222,6 @@
       "name": "repo.list#1",
       "ordinal": 7,
       "json": "{\"id\":\"frame-3\",\"deviceToken\":\"recording-device\",\"method\":\"repo.list\"}"
-    },
-    "55c07df45014": {
-      "branchCompare": "unloaded",
-      "diff": "unloaded",
-      "snapshot": {
-        "kind": "unavailable",
-        "message": "Update Teamerge desktop to review changes on mobile."
-      }
     },
     "5a46fcc976ac": {
       "name": "git.status#1",
@@ -593,6 +584,15 @@
         "category": "Error",
         "message": "",
         "isRpcDeliveryUnknown": true
+      }
+    },
+    "cc825794f3fc": {
+      "status": "fulfilled",
+      "startedAt": 0,
+      "settledAt": 0,
+      "value": {
+        "kind": "unavailable",
+        "message": "Update Teamerge desktop to review changes on mobile."
       }
     },
     "d0e28a73dae6": {
@@ -1085,9 +1085,9 @@
           "sender": ["45d1ea7c0b42"],
           "payloads": ["168d1f64ca9b"],
           "settlements": {
-            "snapshot": "14804a5e414f"
+            "snapshot": "cc825794f3fc"
           },
-          "state": "55c07df45014",
+          "state": "44b47b462963",
           "effects": []
         }
       },

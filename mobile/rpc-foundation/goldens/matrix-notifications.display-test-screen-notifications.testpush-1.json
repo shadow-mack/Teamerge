@@ -156,6 +156,25 @@
         "Could not reach the desktop. Try again."
       ]
     },
+    "39dbb3b59356": {
+      "crash": {
+        "$rpc": "null"
+      },
+      "elements": {
+        "ChevronRight": 1,
+        "Pressable": 2,
+        "Text": 5,
+        "View": 7
+      },
+      "labels": ["Send test notification", "Troubleshooting"],
+      "text": [
+        "Having trouble receiving alerts?",
+        "Send test notification",
+        "Troubleshooting",
+        "Test push delivery, or a local notification when push is unavailable.",
+        "Could not send through Teamerge’s push service. Try again."
+      ]
+    },
     "401bb4233294": {
       "name": "notifications.testPush#1",
       "ordinal": 1,
@@ -240,6 +259,25 @@
         "This desktop does not support push notifications. Update it to receive push. Local test scheduled. Check for the notification. This checks display only; it does not verify agent alert delivery."
       ]
     },
+    "5e2c45d4fd58": {
+      "crash": {
+        "$rpc": "null"
+      },
+      "elements": {
+        "ChevronRight": 1,
+        "Pressable": 2,
+        "Text": 5,
+        "View": 7
+      },
+      "labels": ["Send test notification", "Troubleshooting"],
+      "text": [
+        "Having trouble receiving alerts?",
+        "Send test notification",
+        "Troubleshooting",
+        "Test push delivery, or a local notification when push is unavailable.",
+        "Accepted by Teamerge’s push service. Check for the notification."
+      ]
+    },
     "649d12c8eb9b": {
       "name": "notifications.testPush#1",
       "ordinal": 1,
@@ -274,25 +312,6 @@
           }
         }
       }
-    },
-    "6b7fba36efde": {
-      "crash": {
-        "$rpc": "null"
-      },
-      "elements": {
-        "ChevronRight": 1,
-        "Pressable": 2,
-        "Text": 5,
-        "View": 7
-      },
-      "labels": ["Send test notification", "Troubleshooting"],
-      "text": [
-        "Having trouble receiving alerts?",
-        "Send test notification",
-        "Troubleshooting",
-        "Test push delivery, or a local notification when push is unavailable.",
-        "Accepted by Teamerge’s push service. Check for the notification."
-      ]
     },
     "8a172d4948a9": {
       "crash": {
@@ -329,25 +348,6 @@
         "Troubleshooting",
         "Test push delivery, or a local notification when push is unavailable.",
         "transport failure"
-      ]
-    },
-    "93cdaf5110fc": {
-      "crash": {
-        "$rpc": "null"
-      },
-      "elements": {
-        "ChevronRight": 1,
-        "Pressable": 2,
-        "Text": 5,
-        "View": 7
-      },
-      "labels": ["Send test notification", "Troubleshooting"],
-      "text": [
-        "Having trouble receiving alerts?",
-        "Send test notification",
-        "Troubleshooting",
-        "Test push delivery, or a local notification when push is unavailable.",
-        "Could not send through Teamerge’s push service. Try again."
       ]
     },
     "95172d96bab4": {
@@ -613,7 +613,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "6b7fba36efde",
+          "state": "5e2c45d4fd58",
           "effects": []
         }
       },
@@ -626,7 +626,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "93cdaf5110fc",
+          "state": "39dbb3b59356",
           "effects": []
         }
       },
@@ -639,7 +639,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "93cdaf5110fc",
+          "state": "39dbb3b59356",
           "effects": []
         }
       },
@@ -652,7 +652,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "93cdaf5110fc",
+          "state": "39dbb3b59356",
           "effects": []
         }
       },
@@ -665,7 +665,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "93cdaf5110fc",
+          "state": "39dbb3b59356",
           "effects": []
         }
       },
@@ -678,7 +678,7 @@
             "mount": "eb79a9b3682a",
             "press": "eb79a9b3682a"
           },
-          "state": "93cdaf5110fc",
+          "state": "39dbb3b59356",
           "effects": []
         }
       },

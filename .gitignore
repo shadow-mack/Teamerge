@@ -123,6 +123,8 @@ docs/**
 # Teamerge user guides.
 !docs/install.md
 !docs/packaging.md
+!docs/landing/
+!docs/landing/**
 
 .stably/*
 !.stably/docs/

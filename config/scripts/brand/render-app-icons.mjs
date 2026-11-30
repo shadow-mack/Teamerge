@@ -1,4 +1,4 @@
-// Renders every app, variant and menu bar icon from brand/app-icon.svg and brand/menu-bar-mark.svg.
+// Renders every app, variant and menu bar icon from resources/brand/app-icon.svg and resources/brand/menu-bar-mark.svg.
 // Usage: node config/scripts/brand/render-app-icons.mjs   (macOS; needs Google Chrome, sips, iconutil)
 import { execFileSync } from 'node:child_process'
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -86,7 +86,7 @@ function recolor(svgText, { from, to, mark, sheen }) {
 }
 
 try {
-  const icon = readFileSync(join(repo, 'brand/app-icon.svg'), 'utf8')
+  const icon = readFileSync(join(repo, 'resources/brand/app-icon.svg'), 'utf8')
   const master = join(work, 'classic-1024.png')
   render(icon, 1024, master)
 
@@ -120,7 +120,7 @@ try {
     join(repo, 'resources/app-icons/teamerge-light.png')
   )
 
-  const menuBar = readFileSync(join(repo, 'brand/menu-bar-mark.svg'), 'utf8')
+  const menuBar = readFileSync(join(repo, 'resources/brand/menu-bar-mark.svg'), 'utf8')
   render(menuBar, 16, join(repo, 'resources/tray/teamerge-menu-barTemplate.png'))
   render(menuBar, 32, join(repo, 'resources/tray/teamerge-menu-barTemplate@2x.png'))
 
@@ -140,9 +140,12 @@ try {
   render(markSvg('#ffffff', 400, 255, 190), 400, join(repo, 'mobile/assets/splash-icon.png'), 255)
   render(markSvg('#ffffff', 56, 56, 48), 56, join(repo, 'mobile/assets/notification-icon.png'))
 
-  copyFileSync(join(repo, 'brand/app-icon.svg'), join(repo, 'site/public/icon.svg'))
-  resize(master, 180, join(repo, 'site/public/apple-touch-icon.png'))
-  console.log('Rendered app, variant, menu bar and site icons from brand/app-icon.svg')
+  copyFileSync(
+    join(repo, 'resources/brand/app-icon.svg'),
+    join(repo, 'docs/landing/public/icon.svg')
+  )
+  resize(master, 180, join(repo, 'docs/landing/public/apple-touch-icon.png'))
+  console.log('Rendered app, variant, menu bar and site icons from resources/brand/app-icon.svg')
 } finally {
   rmSync(work, { recursive: true, force: true })
 }

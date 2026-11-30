@@ -12,11 +12,11 @@
 Two branches converging into one: two teammates’ work merging. The secondary branch is drawn at 72%
 opacity.
 
-| File                             | Use                                                              |
-| -------------------------------- | ---------------------------------------------------------------- |
-| `app-icon.svg`                   | The app icon: the mark in white on the indigo-to-blue tile.      |
-| `menu-bar-mark.svg`              | The macOS menu bar template image: solid black, tinted by macOS. |
-| `../resources/teamerge-logo.svg` | The bare white mark, for use on the brand tile in the app.       |
+| File                   | Use                                                              |
+| ---------------------- | ---------------------------------------------------------------- |
+| `app-icon.svg`         | The app icon: the mark in white on the indigo-to-blue tile.      |
+| `menu-bar-mark.svg`    | The macOS menu bar template image: solid black, tinted by macOS. |
+| `../teamerge-logo.svg` | The bare white mark, for use on the brand tile in the app.       |
 
 **The current app icon is a placeholder.** To replace it, overwrite `app-icon.svg` (1024×1024, with the
 tile inset 100 px on each side like the current one) and run:

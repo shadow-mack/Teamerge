@@ -62,6 +62,6 @@ Apple Developer account. Once you have one, set `CSC_LINK`, `CSC_KEY_PASSWORD`, 
 
 ## Icons
 
-The app icon comes from `brand/app-icon.svg`. After changing it, run
+The app icon comes from `resources/brand/app-icon.svg`. After changing it, run
 `pnpm build:icons` to regenerate every icon file; see
-[brand/README.md](../brand/README.md).
+[resources/brand/README.md](../resources/brand/README.md).
