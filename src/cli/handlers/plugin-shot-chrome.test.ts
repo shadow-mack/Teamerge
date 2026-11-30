@@ -35,7 +35,7 @@ afterEach(async () => {
 const shot = (argv: string[], call: ReturnType<typeof vi.fn>) =>
   PLUGIN_VIEW_HANDLERS['plugin shot']!(context(['plugin', 'shot', ...argv], call, cwd))
 
-describe('orca plugin shot --status-bar / --window', () => {
+describe('teamerge plugin shot --status-bar / --window', () => {
   it('asks the host for the status bar and writes <key>-status-bar.png', async () => {
     const call = vi.fn().mockResolvedValue({
       result: {

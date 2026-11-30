@@ -25,7 +25,7 @@
         "systemCode": "EPERM",
         "nextSteps": [
           "Re-run this command outside its sandbox, or as a user allowed to reach the Teamerge runtime.",
-          "Do not restart Teamerge or run 'orca open'; a restart cannot grant this command access."
+          "Do not restart Teamerge or run 'teamerge open'; a restart cannot grant this command access."
         ]
       }
     },

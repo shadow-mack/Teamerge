@@ -45,13 +45,13 @@ function getRevealLabel(platform: string): string {
 
 function getInstallDescription(platform: string): string {
   if (platform === 'darwin') {
-    return 'Register `orca` in /usr/local/bin.'
+    return 'Register `teamerge` in /usr/local/bin.'
   }
   if (platform === 'linux') {
     return 'Register `orca-ide` in ~/.local/bin.'
   }
   if (platform === 'win32') {
-    return 'Register `orca` in your user PATH.'
+    return 'Register `teamerge` in your user PATH.'
   }
   return 'CLI registration is not yet available on this platform.'
 }
@@ -158,7 +158,7 @@ export function CliSection({
         <p className="text-xs text-muted-foreground">
           {translate(
             'auto.components.settings.CliSection.outsideOrcaDescription',
-            'Teamerge terminals already have `orca`. Turn this on to use `orca` from other terminals outside Teamerge.'
+            'Teamerge terminals already have `teamerge`. Turn this on to use `teamerge` from other terminals outside Teamerge.'
           )}
         </p>
       </div>

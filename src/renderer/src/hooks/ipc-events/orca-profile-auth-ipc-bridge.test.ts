@@ -22,7 +22,7 @@ vi.mock('sonner', () => ({
 
 import { registerOrcaProfileAuthIpcBridge } from './orca-profile-auth-ipc-bridge'
 
-describe('orca profile sign-in progress IPC bridge', () => {
+describe('teamerge profile sign-in progress IPC bridge', () => {
   let emitProgress: (progress: OrcaCloudSignInProgress | null) => void
   const snapshots: ((progress: OrcaCloudSignInProgress | null) => void)[] = []
   const WAITING = { link: 'https://login.example/authorize?state=a' }

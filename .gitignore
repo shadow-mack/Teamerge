@@ -123,6 +123,7 @@ docs/**
 # Teamerge user guides.
 !docs/install.md
 !docs/packaging.md
+!docs/privacy.md
 !docs/landing/
 !docs/landing/**
 

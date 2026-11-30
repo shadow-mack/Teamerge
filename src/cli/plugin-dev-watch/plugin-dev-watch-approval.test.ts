@@ -13,7 +13,7 @@ import { runPluginDevWatch, type PluginDevWatchHost } from './plugin-dev-watch-l
 const KEY = 'acme.notes'
 const PATH = '/work/notes'
 const FINGERPRINT = 'ap1-0123456789abcdef'
-const COMMAND = `orca plugin dev watch ${PATH} --approve ${FINGERPRINT}`
+const COMMAND = `teamerge plugin dev watch ${PATH} --approve ${FINGERPRINT}`
 
 const plugin: PluginHostListEntry = {
   pluginKey: KEY,

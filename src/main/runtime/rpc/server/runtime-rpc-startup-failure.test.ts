@@ -154,7 +154,7 @@ describe('runtime RPC startup failure reporting', () => {
         title: 'Teamerge CLI unavailable',
         message: "Teamerge couldn't start its local command transport.",
         detail: expect.stringMatching(
-          /orca status.*orca terminal.*orchestration.*Cause: metadata write failed/s
+          /teamerge status.*teamerge terminal.*orchestration.*Cause: metadata write failed/s
         )
       })
     )

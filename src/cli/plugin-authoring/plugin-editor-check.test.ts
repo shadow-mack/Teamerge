@@ -36,7 +36,7 @@ async function editorPlugin(): Promise<string> {
   return dir
 }
 
-describe('orca plugin check: custom editors', () => {
+describe('teamerge plugin check: custom editors', () => {
   it('passes the editor template and follows its script and imports', async () => {
     const dir = await editorPlugin()
     const [check] = await checkPluginEditors(dir)

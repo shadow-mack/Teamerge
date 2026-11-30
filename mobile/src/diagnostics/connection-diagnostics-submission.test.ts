@@ -1,10 +1,29 @@
-import { describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import {
   boundConnectionDiagnosticsReport,
   submitConnectionDiagnostics
 } from './connection-diagnostics-submission'
 
 describe('submitConnectionDiagnostics', () => {
+  beforeEach(() => {
+    vi.stubEnv('EXPO_PUBLIC_TEAMERGE_FEEDBACK_URL', 'https://feedback.example.test/v1/feedback')
+  })
+  afterEach(() => {
+    vi.unstubAllEnvs()
+  })
+
+  it('sends nothing unless the build names a feedback service', async () => {
+    vi.stubEnv('EXPO_PUBLIC_TEAMERGE_FEEDBACK_URL', '')
+    const fetchImpl = vi.fn<typeof fetch>()
+    await expect(
+      submitConnectionDiagnostics(
+        { report: 'report', appVersion: '0.0.47', platform: 'ios' },
+        fetchImpl
+      )
+    ).resolves.toEqual({ ok: false, error: 'Sending diagnostics is not set up in this build.' })
+    expect(fetchImpl).not.toHaveBeenCalled()
+  })
+
   it('bounds a long report without encoding each retained character', () => {
     const encode = vi.spyOn(TextEncoder.prototype, 'encode')
     let output: string
@@ -44,7 +63,7 @@ describe('submitConnectionDiagnostics', () => {
 
     expect(result).toEqual({ ok: true })
     expect(fetchImpl).toHaveBeenCalledWith(
-      'https://www.onorca.dev/v1/feedback',
+      'https://feedback.example.test/v1/feedback',
       expect.objectContaining({ method: 'POST' })
     )
     const request = fetchImpl.mock.calls[0]?.[1]

@@ -103,7 +103,7 @@ type RunJson = {
   notInstalled: string[]
 }
 
-describe('orca skills install/update', () => {
+describe('teamerge skills install/update', () => {
   beforeEach(async () => {
     paths = await makeHome()
     vi.stubEnv('HOME', paths.home)

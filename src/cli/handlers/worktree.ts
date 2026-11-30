@@ -227,7 +227,7 @@ export const WORKTREE_HANDLERS: Record<string, CommandHandler> = {
     if (parentSelector && getWorkspaceKeyParentSelector(parentSelector)?.startsWith('folder:')) {
       throw new RuntimeClientError(
         'invalid_argument',
-        `Parent selector "${parentSelector}" is a folder. Folder parents are accepted only by orca worktree create.`
+        `Parent selector "${parentSelector}" is a folder. Folder parents are accepted only by teamerge worktree create.`
       )
     }
     const readFlags = getWorktreeReadFlags(flags)
@@ -255,7 +255,7 @@ export const WORKTREE_HANDLERS: Record<string, CommandHandler> = {
       parentSelector
         ? [
             `Teamerge could not find the worktree selector "${worktree}" or the parent selector "${parentSelector}". The server did not identify which selector failed.`,
-            'Check both selectors with orca worktree show --worktree <selector> --json.'
+            'Check both selectors with teamerge worktree show --worktree <selector> --json.'
           ]
         : []
     )

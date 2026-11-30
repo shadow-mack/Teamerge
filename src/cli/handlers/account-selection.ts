@@ -25,7 +25,7 @@ const ACCOUNT_AGENTS = ['claude', 'codex', 'opencode', 'devin', 'antigravity'] a
 type AccountAgent = (typeof ACCOUNT_AGENTS)[number]
 
 const AGENT_FLAG_HINT = 'Use --agent claude|codex|opencode|devin|antigravity.'
-const ACCOUNT_FLAG_HINT = 'Use --account <id|email|label|system> from `orca account list`.'
+const ACCOUNT_FLAG_HINT = 'Use --account <id|email|label|system> from `teamerge account list`.'
 
 /** One saved account and the names `--account` may call it by (email, label, subject). */
 type AccountChoice = { id: string; names: readonly (string | null | undefined)[] }
@@ -282,7 +282,7 @@ function resolveSavedAccountId(
   }
   throw new RuntimeClientError(
     'invalid_argument',
-    `No managed ${label} account matches "${query}". Run \`orca account list\` to see the saved accounts.`
+    `No managed ${label} account matches "${query}". Run \`teamerge account list\` to see the saved accounts.`
   )
 }
 
@@ -312,7 +312,7 @@ export async function removeAgentAccount(ctx: HandlerContext): Promise<void> {
   if (query === 'system') {
     throw new RuntimeClientError(
       'invalid_argument',
-      'System credentials are never removed; pass a saved account from `orca account list`.'
+      'System credentials are never removed; pass a saved account from `teamerge account list`.'
     )
   }
   const provider = providerAccounts(ctx, agent)

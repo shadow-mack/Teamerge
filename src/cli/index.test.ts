@@ -333,7 +333,7 @@ describe('unknown command surfaces a suggestion', () => {
     expect(process.exitCode).toBe(1)
     const stderr = errorSpy.mock.calls.map((call) => String(call[0])).join('\n')
     expect(stderr).toContain('Unknown command: worktree remov')
-    expect(stderr).toContain('orca worktree')
+    expect(stderr).toContain('teamerge worktree')
   })
 
   it.each([
@@ -355,7 +355,7 @@ describe('unknown command surfaces a suggestion', () => {
       const output = logSpy.mock.calls.flat().join('\n')
       expect(output).toContain('invalid_argument')
       expect(JSON.parse(output)).toHaveProperty('ok', false)
-      expect(output).not.toContain(`orca ${forbidden}`)
+      expect(output).not.toContain(`teamerge ${forbidden}`)
       expect(output).not.toContain(`"${forbidden}"`)
       expect(runtimeClientConstructorMock).not.toHaveBeenCalled()
       expect(callMock).not.toHaveBeenCalled()
@@ -364,7 +364,7 @@ describe('unknown command surfaces a suggestion', () => {
     }
 
     await main(input.split(' '), '/tmp/repo')
-    expect(errorSpy.mock.calls.flat().join('\n')).not.toContain(`orca ${forbidden}`)
+    expect(errorSpy.mock.calls.flat().join('\n')).not.toContain(`teamerge ${forbidden}`)
     expect(runtimeClientConstructorMock).not.toHaveBeenCalled()
     expect(callMock).not.toHaveBeenCalled()
   })
@@ -467,7 +467,7 @@ describe('unknown help command surfaces a suggestion', () => {
     await main(argv, '/tmp/repo')
 
     expect(process.exitCode).toBe(1)
-    expect(logSpy.mock.calls.flat().join('\n')).toContain('Did you mean: orca worktree')
+    expect(logSpy.mock.calls.flat().join('\n')).toContain('Did you mean: teamerge worktree')
     logSpy.mockRestore()
     process.exitCode = 0
   })
@@ -493,7 +493,7 @@ describe('nested command group help', () => {
 
         expect(process.exitCode).toBe(0)
         const output = logSpy.mock.calls.flat().join('\n')
-        expect(output).toContain(`orca ${path}`)
+        expect(output).toContain(`teamerge ${path}`)
         for (const command of commands) {
           expect(output).toContain(command)
         }
@@ -518,8 +518,8 @@ describe('nested command group help', () => {
 
       expect(process.exitCode).toBe(1)
       const stderr = errorSpy.mock.calls.flat().join('\n')
-      expect(stderr).toContain('Missing subcommand for: orca skills')
-      expect(stderr).toContain('orca skills --help')
+      expect(stderr).toContain('Missing subcommand for: teamerge skills')
+      expect(stderr).toContain('teamerge skills --help')
       expect(stderr).not.toContain('Did you mean')
       expect(runtimeClientConstructorMock).not.toHaveBeenCalled()
     } finally {

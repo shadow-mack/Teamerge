@@ -163,7 +163,7 @@ function formatComputerFollowUpCommand(
   target: ComputerActionFollowUpTarget
 ): string {
   const args = [
-    'orca',
+    'teamerge',
     'computer',
     'get-app-state',
     '--app',

@@ -47,7 +47,7 @@ import { main } from './index'
 import { okFixture, queueFixtures } from './test-fixtures'
 import { useWorktreeAwarenessEnvironment } from './index-test-harness'
 
-describe('orca worktree activate', () => {
+describe('teamerge worktree activate', () => {
   useWorktreeAwarenessEnvironment({
     callMock,
     serveOrcaAppMock,

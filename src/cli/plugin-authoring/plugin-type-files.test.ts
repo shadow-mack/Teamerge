@@ -17,7 +17,7 @@ afterEach(async () => {
   await Promise.all(roots.splice(0).map((root) => rm(root, { recursive: true, force: true })))
 })
 
-describe('orca plugin types', () => {
+describe('teamerge plugin types', () => {
   it('refreshes on dev load only for folders that use TypeScript or components panels', async () => {
     const root = await tempRoot()
     const html = join(root, 'html-panel')

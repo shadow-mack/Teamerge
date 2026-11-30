@@ -723,7 +723,7 @@
         "remoteUnsupported": "Управляйте идентификацией браузера на удалённом сервере через Teamerge CLI.",
         "loading": "Загрузка…",
         "resetRequired": "Перед изменением данных идентификации необходимо явно сбросить их.",
-        "resetRequiredCommand": "Сбросьте их из командной строки: orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "Сбросьте их из командной строки: teamerge browser identity set --mode <mode> --reset",
         "optionClean": "Очищенная",
         "optionCleanTooltip": "Удаляет токены Teamerge и Electron, чтобы соответствовать импортированным сессиям Chrome.",
         "optionNative": "Встроенная",
@@ -6732,8 +6732,8 @@
           "automationRunMissing": "История запусков больше не доступна.",
           "automationAvailabilityUnavailable": "Не удалось проверить доступность автоматизации.",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "Создано агентом через `orca worktree create`",
-          "cliCreatedFromShell": "Создано через `orca worktree create`",
+          "cliCreatedFromAgent": "Создано агентом через `teamerge worktree create`",
+          "cliCreatedFromShell": "Создано через `teamerge worktree create`",
           "cliStartupAgent": "Запущено с {{value0}}",
           "cliCreated": "Создано через Teamerge CLI",
           "linkedJira": "Связано: Jira {{value0}}"
@@ -8086,7 +8086,7 @@
           "5dae812f50": "Обновить",
           "52e640f3a0": "Обновить статус CLI",
           "38edbb5721": "Команда оболочки",
-          "outsideOrcaDescription": "В терминалах Teamerge команда `orca` уже доступна. Включите, чтобы использовать `orca` в других терминалах вне Teamerge.",
+          "outsideOrcaDescription": "В терминалах Teamerge команда `teamerge` уже доступна. Включите, чтобы использовать `teamerge` в других терминалах вне Teamerge.",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "Не удалось удалить `{{value0}}` из PATH.",
           "af5540930c": "`{{value0}}` удалён из PATH.",
@@ -16322,7 +16322,7 @@
             "4795ac2d4a": "Попробуйте попросить:",
             "53905bd076": "Предпросмотр для разработки: открываем терминал настройки навыков.",
             "1da82af45b": "Teamerge CLI требует внимания",
-            "ce13a742d0": "`orca` зарегистрирован в PATH.",
+            "ce13a742d0": "`teamerge` зарегистрирован в PATH.",
             "d1a86c7eb5": "Откройте настройки, чтобы завершить настройку CLI.",
             "cliInstallFailed": "Не удалось установить Teamerge CLI.",
             "splitPrPrompt": "«Раздели этот PR на два <term>рабочих дерева</term> и создай PR для каждого»."
@@ -16428,7 +16428,7 @@
           },
           "MobileEmulatorAgentSetupGuideSteps": {
             "21f5687c07": "Навык Teamerge CLI",
-            "64fb057667": "Обучает агентов командам orca emulator для этого рабочего дерева."
+            "64fb057667": "Обучает агентов командам teamerge emulator для этого рабочего дерева."
           },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "Скрыть",
@@ -21423,7 +21423,7 @@
       "continueButton": "Продолжить без CLI",
       "title": "CLI Teamerge недоступен",
       "message": "Teamerge не смогла запустить локальный канал команд.",
-      "detail": "Teamerge продолжит работу, но команды orca status, orca terminal и orchestration в этой сессии недоступны.\n\n{{guidance}}\n\nПричина: {{cause}}",
+      "detail": "Teamerge продолжит работу, но команды teamerge status, teamerge terminal и orchestration в этой сессии недоступны.\n\n{{guidance}}\n\nПричина: {{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge не смогла записать файл среды выполнения. Проверьте права доступа к папке данных Teamerge и перезапустите приложение.",
         "storageUnavailable": "Возможно, ваш диск заполнен или доступен только для чтения. Освободите место, затем перезапустите Teamerge.",
@@ -23273,13 +23273,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "Неверный код сопряжения. Ожидается URL вида orca://pair?... или данные сопряжения без ссылки.",
       "selfPairingCode": "Этот код сопряжения относится к этому же экземпляру Teamerge. Создайте код на другом компьютере.",
-      "managedDeployment": "Teamerge запускает этот сервер для вас на SSH-сервере; здесь нельзя заменить или удалить его сопряжение. Чтобы вывести его из эксплуатации, выполните `orca environment stop --environment <name> --yes` или откройте Настройки > Teamerge на ваших SSH-серверах; если SSH-сервер больше не существует, выполните `orca environment forget --environment <name> --yes`.",
+      "managedDeployment": "Teamerge запускает этот сервер для вас на SSH-сервере; здесь нельзя заменить или удалить его сопряжение. Чтобы вывести его из эксплуатации, выполните `teamerge environment stop --environment <name> --yes` или откройте Настройки > Teamerge на ваших SSH-серверах; если SSH-сервер больше не существует, выполните `teamerge environment forget --environment <name> --yes`.",
       "sshAccessChangePending": "Изменение доступа SSH к этому серверу не завершено. Повторите попытку или отмените изменение в разделе Настройки > Удалённые серверы Teamerge > Доступ SSH к сопряжённым серверам, прежде чем заменять сопряжение или удалять сервер.",
       "sshAccessLinked": "Отвяжите доступ SSH к этому серверу в разделе Настройки > Удалённые серверы Teamerge > Доступ SSH к сопряжённым серверам, прежде чем заменять сопряжение или удалять сервер.",
       "alreadyPairedCloudWorkspace": "Этот сервер уже сопряжён как «{{name}}». Он принадлежит облачному рабочему пространству, которое повторно сопрягает его при возобновлении работы.",
       "alreadyPairedCloudIdentity": "Этот сервер уже сопряжён как «{{name}}». Сервер облачного рабочего пространства повторно использует идентификатор этого сервера, поэтому он не был сохранён.",
       "alreadyPairedWslHost": "Этот сервер уже сопряжён как «{{name}}». Teamerge управляет им как сервером WSL, поэтому здесь нельзя заменить его сопряжение.",
-      "alreadyPairedManagedDeployment": "Этот сервер уже сопряжён как «{{name}}». Teamerge запускает этот сервер для вас на SSH-сервере; здесь нельзя заменить или удалить его сопряжение. Чтобы вывести его из эксплуатации, выполните `orca environment stop --environment <name> --yes` или откройте Настройки > Teamerge на ваших SSH-серверах; если SSH-сервер больше не существует, выполните `orca environment forget --environment <name> --yes`.",
+      "alreadyPairedManagedDeployment": "Этот сервер уже сопряжён как «{{name}}». Teamerge запускает этот сервер для вас на SSH-сервере; здесь нельзя заменить или удалить его сопряжение. Чтобы вывести его из эксплуатации, выполните `teamerge environment stop --environment <name> --yes` или откройте Настройки > Teamerge на ваших SSH-серверах; если SSH-сервер больше не существует, выполните `teamerge environment forget --environment <name> --yes`.",
       "alreadyPairedSshAccessChangePending": "Этот сервер уже сопряжён как «{{name}}». Изменение доступа SSH к этому серверу не завершено. Повторите попытку или отмените изменение в разделе Настройки > Удалённые серверы Teamerge > Доступ SSH к сопряжённым серверам, прежде чем заменять сопряжение или удалять сервер.",
       "alreadyPairedSshAccessLinked": "Этот сервер уже сопряжён как «{{name}}». Отвяжите доступ SSH к этому серверу в разделе Настройки > Удалённые серверы Teamerge > Доступ SSH к сопряжённым серверам, прежде чем заменять сопряжение или удалять сервер.",
       "alreadyPairedAddAgain": "Этот сервер уже сопряжён как «{{name}}». Чтобы обновить подключение, добавьте его снова в разделе Настройки > Удалённые серверы Teamerge.",

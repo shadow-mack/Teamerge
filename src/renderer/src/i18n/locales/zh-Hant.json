@@ -642,7 +642,7 @@
         "remoteUnsupported": "使用 Teamerge CLI 管理遠端主機上的瀏覽器識別設定。",
         "loading": "載入中…",
         "resetRequired": "變更瀏覽器識別設定前，必須先手動重設識別資料。",
-        "resetRequiredCommand": "透過命令列重設：orca browser identity set --mode <mode> --reset",
+        "resetRequiredCommand": "透過命令列重設：teamerge browser identity set --mode <mode> --reset",
         "optionClean": "精簡",
         "optionCleanTooltip": "移除 Teamerge 與 Electron 標記，以符合匯入的 Chrome 工作階段。",
         "optionNative": "原生",
@@ -6272,8 +6272,8 @@
           "automationRunMissing": "執行歷史已不可用。",
           "automationAvailabilityUnavailable": "無法檢查自動化可用性。",
           "cliHeader": "Teamerge CLI",
-          "cliCreatedFromAgent": "由代理程式透過 `orca worktree create` 建立",
-          "cliCreatedFromShell": "透過 `orca worktree create` 建立",
+          "cliCreatedFromAgent": "由代理程式透過 `teamerge worktree create` 建立",
+          "cliCreatedFromShell": "透過 `teamerge worktree create` 建立",
           "cliStartupAgent": "以 {{value0}} 啟動",
           "cliCreated": "由 Teamerge CLI 建立",
           "linkedJira": "已關聯 Jira {{value0}}"
@@ -7565,7 +7565,7 @@
           "5dae812f50": "重新整理",
           "52e640f3a0": "重新整理 CLI 狀態",
           "38edbb5721": "Shell 命令",
-          "outsideOrcaDescription": "Teamerge 終端機已內建 `orca`。開啟後可在 Teamerge 以外的其他終端機中使用 `orca`。",
+          "outsideOrcaDescription": "Teamerge 終端機已內建 `teamerge`。開啟後可在 Teamerge 以外的其他終端機中使用 `teamerge`。",
           "c5c0f2641d": "Teamerge CLI",
           "d77352f2df": "無法從 PATH 中刪除 `{{value0}}`。",
           "af5540930c": "已從 PATH 中刪除 `{{value0}}`。",
@@ -15642,7 +15642,7 @@
             "4795ac2d4a": "嘗試詢問：",
             "53905bd076": "開發預覽：開啟技能設定終端機。",
             "1da82af45b": "Teamerge CLI 需要注意",
-            "ce13a742d0": "在 PATH 中註冊了 `orca`。",
+            "ce13a742d0": "在 PATH 中註冊了 `teamerge`。",
             "d1a86c7eb5": "開啟「設定」以完成 CLI 設定。",
             "cliInstallFailed": "Teamerge CLI 安裝失敗。",
             "splitPrPrompt": "「將這個 PR 拆分到兩個<term>工作樹</term>，並各自建立 PR。」"
@@ -15748,7 +15748,7 @@
           },
           "MobileEmulatorAgentSetupGuideSteps": {
             "21f5687c07": "Teamerge CLI 技能",
-            "64fb057667": "教導代理程式使用此工作樹的 orca emulator 命令。"
+            "64fb057667": "教導代理程式使用此工作樹的 teamerge emulator 命令。"
           },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "關閉",
@@ -20422,7 +20422,7 @@
       "continueButton": "不使用 CLI 繼續",
       "title": "Teamerge CLI 不可用",
       "message": "Teamerge 無法啟動其本機命令傳輸通道。",
-      "detail": "Teamerge 仍可正常運作，但在此工作階段中無法使用 orca status、orca terminal 和 orchestration 等命令。\n\n{{guidance}}\n\n原因：{{cause}}",
+      "detail": "Teamerge 仍可正常運作，但在此工作階段中無法使用 teamerge status、teamerge terminal 和 orchestration 等命令。\n\n{{guidance}}\n\n原因：{{cause}}",
       "guidance": {
         "permissionDenied": "Teamerge 無法寫入其執行階段檔案。請檢查 Teamerge 存放資料的資料夾權限，然後重新啟動。",
         "storageUnavailable": "磁碟可能已滿或為唯讀。請釋放空間，然後重新啟動 Teamerge。",
@@ -22207,13 +22207,13 @@
     "remoteServerPairingErrors": {
       "invalidPairingCode": "配對碼無效。需要 orca://pair?... URL 或原始配對資料。",
       "selfPairingCode": "此配對碼是給目前這個 Teamerge 用的。請改在另一臺電腦上產生配對碼。",
-      "managedDeployment": "Teamerge 會在 SSH 主機上為你執行此伺服器；無法在此取代或移除其配對。若要停用，請執行 `orca environment stop --environment <name> --yes`，或使用設定 > SSH 主機上的 Teamerge；若主機已不存在，請執行 `orca environment forget --environment <name> --yes`。",
+      "managedDeployment": "Teamerge 會在 SSH 主機上為你執行此伺服器；無法在此取代或移除其配對。若要停用，請執行 `teamerge environment stop --environment <name> --yes`，或使用設定 > SSH 主機上的 Teamerge；若主機已不存在，請執行 `teamerge environment forget --environment <name> --yes`。",
       "sshAccessChangePending": "此伺服器的 SSH 存取變更未完成。取代配對或移除此伺服器前，請在設定 > 遠端 Teamerge 伺服器 > 已配對伺服器的 SSH 存取中重試或取消變更。",
       "sshAccessLinked": "取代配對或移除此伺服器前，請在設定 > 遠端 Teamerge 伺服器 > 已配對伺服器的 SSH 存取中解除此伺服器的 SSH 存取連結。",
       "alreadyPairedCloudWorkspace": "此伺服器已配對為「{{name}}」。它屬於雲端工作區，該工作區恢復執行時會再次與其配對。",
       "alreadyPairedCloudIdentity": "此伺服器已配對為「{{name}}」。雲端工作區的伺服器重複使用了該伺服器的身分，因此未儲存。",
       "alreadyPairedWslHost": "此伺服器已配對為「{{name}}」。Teamerge 將其作為 WSL 主機管理，因此無法在此取代其配對。",
-      "alreadyPairedManagedDeployment": "此伺服器已配對為「{{name}}」。Teamerge 會在 SSH 主機上為你執行此伺服器；無法在此取代或移除其配對。若要停用，請執行 `orca environment stop --environment <name> --yes`，或使用設定 > SSH 主機上的 Teamerge；若主機已不存在，請執行 `orca environment forget --environment <name> --yes`。",
+      "alreadyPairedManagedDeployment": "此伺服器已配對為「{{name}}」。Teamerge 會在 SSH 主機上為你執行此伺服器；無法在此取代或移除其配對。若要停用，請執行 `teamerge environment stop --environment <name> --yes`，或使用設定 > SSH 主機上的 Teamerge；若主機已不存在，請執行 `teamerge environment forget --environment <name> --yes`。",
       "alreadyPairedSshAccessChangePending": "此伺服器已配對為「{{name}}」。此伺服器的 SSH 存取變更未完成。取代配對或移除此伺服器前，請在設定 > 遠端 Teamerge 伺服器 > 已配對伺服器的 SSH 存取中重試或取消變更。",
       "alreadyPairedSshAccessLinked": "此伺服器已配對為「{{name}}」。取代配對或移除此伺服器前，請在設定 > 遠端 Teamerge 伺服器 > 已配對伺服器的 SSH 存取中解除此伺服器的 SSH 存取連結。",
       "alreadyPairedAddAgain": "此伺服器已配對為「{{name}}」。若要更新其連線，請在設定 > 遠端 Teamerge 伺服器中重新新增。",

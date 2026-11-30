@@ -30,7 +30,7 @@ function submission(parts: (string | OrchestrationAgentReference)[]) {
   return { text, document }
 }
 const line = (label: string, address: string) =>
-  `[Teamerge agent "${label}": ${address} — message it with orca orchestration send --to ${address}]`
+  `[Teamerge agent "${label}": ${address} — message it with teamerge orchestration send --to ${address}]`
 function send(parts: (string | OrchestrationAgentReference)[]) {
   const { text, document } = submission(parts)
   return serializeNativeChatAgentReferences(text, document)

@@ -174,7 +174,7 @@ export function selectEnclosingWorktreeSelectionOnHost(
                 'Run the command in your own live Teamerge terminal with ORCA_TERMINAL_HANDLE preserved.'
               ]
             : [
-                'Inspect a chosen workspace with `orca worktree show --worktree <selector> --json`.',
+                'Inspect a chosen workspace with `teamerge worktree show --worktree <selector> --json`.',
                 purpose === 'current'
                   ? 'Use the intended action’s target flag to select that workspace; current has no replacement target flag.'
                   : `Pass ${flag} <selector> on your original invocation${purpose === 'ports' ? '; native folders require --all for a host-wide scan' : ''}.`,
@@ -224,7 +224,7 @@ export function selectEnclosingRepoOnHost(
       {
         projects,
         nextSteps: [
-          'Run `orca repo list --json` or `orca project list --json`, then pass the intended --repo or --project selector.'
+          'Run `teamerge repo list --json` or `teamerge project list --json`, then pass the intended --repo or --project selector.'
         ]
       }
     )

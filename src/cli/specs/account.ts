@@ -6,7 +6,7 @@ export const ACCOUNT_COMMAND_SPECS: CommandSpec[] = [
     path: ['account', 'add'],
     summary: 'Add a managed agent account by signing in on this Teamerge host',
     usage:
-      'orca account add [--agent claude|codex|opencode|devin] [--label <name>] [--integration <id>] [--method <id>] [--answer <key=value>]... [--json]',
+      'teamerge account add [--agent claude|codex|opencode|devin] [--label <name>] [--integration <id>] [--method <id>] [--answer <key=value>]... [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'agent', 'label', 'integration', 'method', 'answer'],
     repeatableFlags: ['answer'],
     notes: [
@@ -21,36 +21,36 @@ export const ACCOUNT_COMMAND_SPECS: CommandSpec[] = [
       '--agent defaults to claude. Requires the Teamerge runtime to be running on this machine.'
     ],
     examples: [
-      'orca account add',
-      'orca account add --agent codex',
-      'orca account add --agent opencode --integration github-copilot --method <id> --answer <key=value>'
+      'teamerge account add',
+      'teamerge account add --agent codex',
+      'teamerge account add --agent opencode --integration github-copilot --method <id> --answer <key=value>'
     ]
   },
   {
     path: ['account', 'list'],
     summary: 'List managed agent accounts on this Teamerge host',
-    usage: 'orca account list [--agent claude|codex|opencode|devin|antigravity] [--json]',
+    usage: 'teamerge account list [--agent claude|codex|opencode|devin|antigravity] [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'agent'],
     notes: [
-      "Lists the accounts on this machine with the ids `orca account select` and `orca account rm` accept. `system` is the provider's own sign-in outside Teamerge.",
+      "Lists the accounts on this machine with the ids `teamerge account select` and `teamerge account rm` accept. `system` is the provider's own sign-in outside Teamerge.",
       '`--environment` / `--pairing-code` are rejected rather than ignored; run it on the host whose accounts you want to see.'
     ],
-    examples: ['orca account list', 'orca account list --agent claude']
+    examples: ['teamerge account list', 'teamerge account list --agent claude']
   },
   {
     path: ['account', 'select'],
     summary: 'Select the account new agent launches use on this Teamerge host',
     usage:
-      'orca account select --agent claude|codex|opencode|devin|antigravity --account <id|email|label|system> [--json]',
+      'teamerge account select --agent claude|codex|opencode|devin|antigravity --account <id|email|label|system> [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'agent', 'account'],
     notes: [
-      "--account takes an id, email or label from `orca account list`, or `system` for the provider's own sign-in. An email shared by several accounts is refused; pass the id.",
+      "--account takes an id, email or label from `teamerge account list`, or `system` for the provider's own sign-in. An email shared by several accounts is refused; pass the id.",
       'The selection applies to agents launched on this host after it, like the status-bar account switcher. Antigravity has no `system` default.'
     ],
     examples: [
-      'orca account select --agent claude --account me@work.example',
-      'orca account select --agent codex --account system',
-      'orca account select --agent antigravity --account me@gmail.example'
+      'teamerge account select --agent claude --account me@work.example',
+      'teamerge account select --agent codex --account system',
+      'teamerge account select --agent antigravity --account me@gmail.example'
     ]
   },
   {
@@ -59,7 +59,7 @@ export const ACCOUNT_COMMAND_SPECS: CommandSpec[] = [
     destructive: true,
     summary: 'Remove a managed agent account and its private data',
     usage:
-      'orca account rm --agent claude|codex|opencode|devin|antigravity --account <id|email|label> [--json]',
+      'teamerge account rm --agent claude|codex|opencode|devin|antigravity --account <id|email|label> [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'agent', 'account'],
     notes: [
       'Deletes the credentials Teamerge saved for that account (and, for OpenCode and Devin, the conversation data in its profile). Stop its running agents first. System credentials are never removed.',

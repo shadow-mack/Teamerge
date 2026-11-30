@@ -420,15 +420,15 @@ describe('consumed cwd parent at the production authority boundary', () => {
   it('keeps the complete original refusal bounded for plain creation and every finite agent', () => {
     const codex = [
       'Teamerge did not create the workspace or start codex because more than one workspace matched the current directory when this request was prepared.',
-      'Run `orca worktree list --limit 10000 --json` with the same server and host selection. Match path and host; if truncated, repeat with a larger --limit using totalCount. Choose id:<id> (or identity:<identity.key> for a shared ID), then add --parent-worktree <selector> to your original invocation, or deliberately use --no-parent. Pass the selector as one argument quoted for your shell.',
+      'Run `teamerge worktree list --limit 10000 --json` with the same server and host selection. Match path and host; if truncated, repeat with a larger --limit using totalCount. Choose id:<id> (or identity:<identity.key> for a shared ID), then add --parent-worktree <selector> to your original invocation, or deliberately use --no-parent. Pass the selector as one argument quoted for your shell.',
       'To choose a parent, start a fresh request without --retry-launch; retrying the old ID returns this refusal.'
     ].join('\n')
     expect(formatAmbiguousCwdParentMessage('codex')).toBe(codex)
     expect(formatAmbiguousCwdParentMessage()).toBe(codex.replace(' or start codex', ''))
-    expect(formatAmbiguousCwdParentMessage()).toHaveLength(626)
+    expect(formatAmbiguousCwdParentMessage()).toHaveLength(630)
     expect(
       Math.max(...ALL_TUI_AGENTS.map((agent) => formatAmbiguousCwdParentMessage(agent).length))
-    ).toBe(654)
+    ).toBe(658)
     for (const agent of ALL_TUI_AGENTS) {
       expect(formatAmbiguousCwdParentMessage(agent)).toBe(
         codex.replace('or start codex', `or start ${agent}`)

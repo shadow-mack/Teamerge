@@ -5,7 +5,7 @@ export const REMOTE_SERVER_PAIRING_FAILURE_COPY = {
   selfPairingCode:
     'This pairing code is for this Teamerge itself. Generate the code on the other computer instead.',
   managedDeployment:
-    'Teamerge runs this server on an SSH host for you; its pairing cannot be replaced or removed here. To decommission it, run `orca environment stop --environment <name> --yes` or use Settings > Teamerge on your SSH hosts; for a host that is gone, run `orca environment forget --environment <name> --yes`.',
+    'Teamerge runs this server on an SSH host for you; its pairing cannot be replaced or removed here. To decommission it, run `teamerge environment stop --environment <name> --yes` or use Settings > Teamerge on your SSH hosts; for a host that is gone, run `teamerge environment forget --environment <name> --yes`.',
   sshAccessChangePending:
     "This server's SSH access change didn't finish. Retry or cancel it under Settings > Remote Teamerge Servers > SSH access for paired servers before replacing its pairing or removing it.",
   sshAccessLinked:
@@ -17,7 +17,7 @@ export const REMOTE_SERVER_PAIRING_FAILURE_COPY = {
   alreadyPairedWslHost:
     'This server is already paired as "{{name}}". Teamerge manages it as a WSL host, so its pairing cannot be replaced here.',
   alreadyPairedManagedDeployment:
-    'This server is already paired as "{{name}}". Teamerge runs this server on an SSH host for you; its pairing cannot be replaced or removed here. To decommission it, run `orca environment stop --environment <name> --yes` or use Settings > Teamerge on your SSH hosts; for a host that is gone, run `orca environment forget --environment <name> --yes`.',
+    'This server is already paired as "{{name}}". Teamerge runs this server on an SSH host for you; its pairing cannot be replaced or removed here. To decommission it, run `teamerge environment stop --environment <name> --yes` or use Settings > Teamerge on your SSH hosts; for a host that is gone, run `teamerge environment forget --environment <name> --yes`.',
   alreadyPairedSshAccessChangePending:
     'This server is already paired as "{{name}}". This server\'s SSH access change didn\'t finish. Retry or cancel it under Settings > Remote Teamerge Servers > SSH access for paired servers before replacing its pairing or removing it.',
   alreadyPairedSshAccessLinked:

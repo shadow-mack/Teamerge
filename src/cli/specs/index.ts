@@ -29,7 +29,8 @@ import { SEARCH_COMMAND_SPECS } from './search'
 import { PROFILE_STATE_COMMAND_SPECS } from './profile-state'
 import { REFERENCE_COMMAND_SPECS } from './reference'
 import { PORTS_COMMAND_SPECS } from './ports'
-import { PLUGIN_AUTHORING_COMMAND_SPECS, PLUGIN_RUNTIME_COMMAND_SPECS } from './plugin'
+import { PLUGIN_AUTHORING_COMMAND_SPECS } from './plugin-authoring'
+import { PLUGIN_RUNTIME_COMMAND_SPECS } from './plugin'
 import { PLUGIN_VIEW_COMMAND_SPECS } from './plugin-view'
 
 export const COMMAND_SPECS: CommandSpec[] = [

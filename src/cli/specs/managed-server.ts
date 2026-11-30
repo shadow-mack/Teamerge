@@ -2,36 +2,36 @@ import type { CommandSpec } from '../args'
 import { LOCAL_COMMAND_FLAGS } from '../args'
 
 const SELECTOR_NOTE =
-  '--environment names a managed Teamerge server this machine deployed over SSH (see `orca environment list`); it is a selector here, not a routing flag.'
+  '--environment names a managed Teamerge server this machine deployed over SSH (see `teamerge environment list`); it is a selector here, not a routing flag.'
 const DESKTOP_NOTE =
-  'Runs on this machine’s Teamerge desktop app, the same action as Settings > Teamerge on your SSH hosts. A runtime without the SSH registry (headless `orca serve`) refuses it.'
+  'Runs on this machine’s Teamerge desktop app, the same action as Settings > Teamerge on your SSH hosts. A runtime without the SSH registry (headless `teamerge serve`) refuses it.'
 
 export const MANAGED_SERVER_COMMAND_SPECS: CommandSpec[] = [
   {
     path: ['environment', 'status'],
     summary: 'Show a managed Teamerge server’s active version, terminals and pending work',
-    usage: 'orca environment status --environment <selector> [--json]',
+    usage: 'teamerge environment status --environment <selector> [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment'],
     notes: [SELECTOR_NOTE, DESKTOP_NOTE],
-    examples: ['orca environment status --environment build-box']
+    examples: ['teamerge environment status --environment build-box']
   },
   {
     path: ['environment', 'update'],
     summary: 'Update a managed Teamerge server to this build’s version',
-    usage: 'orca environment update --environment <selector> [--force] [--json]',
+    usage: 'teamerge environment update --environment <selector> [--force] [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment', 'force'],
     notes: [
       'Without --force, an update that would restart over running terminals is deferred and reported, not applied.',
       SELECTOR_NOTE,
       DESKTOP_NOTE
     ],
-    examples: ['orca environment update --environment build-box']
+    examples: ['teamerge environment update --environment build-box']
   },
   {
     path: ['environment', 'rollback'],
     destructive: true,
     summary: 'Roll a managed Teamerge server back to its previous version',
-    usage: 'orca environment rollback --environment <selector> [--json]',
+    usage: 'teamerge environment rollback --environment <selector> [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment'],
     notes: [SELECTOR_NOTE, DESKTOP_NOTE]
   },
@@ -39,7 +39,7 @@ export const MANAGED_SERVER_COMMAND_SPECS: CommandSpec[] = [
     path: ['environment', 'recover'],
     summary: 'Finish or undo a managed Teamerge server’s interrupted update, rollback or stop',
     usage:
-      'orca environment recover --environment <selector> [--accept-changed-state --yes] [--json]',
+      'teamerge environment recover --environment <selector> [--accept-changed-state --yes] [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment', 'accept-changed-state', 'yes'],
     notes: [
       'When a rejected build changed profile state, recover refuses rather than restart the previous build over it. --accept-changed-state --yes restores the prelaunch snapshot instead, the same as Restore in Settings > Teamerge on your SSH hosts; what the rejected build changed is discarded.',
@@ -47,30 +47,30 @@ export const MANAGED_SERVER_COMMAND_SPECS: CommandSpec[] = [
       DESKTOP_NOTE
     ],
     examples: [
-      'orca environment recover --environment build-box',
-      'orca environment recover --environment build-box --accept-changed-state --yes'
+      'teamerge environment recover --environment build-box',
+      'teamerge environment recover --environment build-box --accept-changed-state --yes'
     ]
   },
   {
     path: ['environment', 'stop'],
     destructive: true,
     summary: 'Stop a managed Teamerge server and unlink it from this machine (decommission)',
-    usage: 'orca environment stop --environment <selector> --yes [--json]',
+    usage: 'teamerge environment stop --environment <selector> --yes [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment', 'yes'],
     notes: [
       'Stops orcad on the SSH host and, once the host proves it exited, removes the server from this machine and disconnects the host. Its terminals end. Connecting the host again sets up a new server. Requires --yes.',
-      'If the host cannot prove orcad exited, the server stays linked and the refusal says why; nothing is removed on a guess. For a host that is gone for good, use `orca environment forget`.',
-      'If this server is the default host for new projects, choose another one first. `orca environment cancel-stop` withdraws a stop orcad has not acted on yet.',
+      'If the host cannot prove orcad exited, the server stays linked and the refusal says why; nothing is removed on a guess. For a host that is gone for good, use `teamerge environment forget`.',
+      'If this server is the default host for new projects, choose another one first. `teamerge environment cancel-stop` withdraws a stop orcad has not acted on yet.',
       SELECTOR_NOTE,
       DESKTOP_NOTE
     ],
-    examples: ['orca environment stop --environment build-box --yes']
+    examples: ['teamerge environment stop --environment build-box --yes']
   },
   {
     path: ['environment', 'forget'],
     destructive: true,
     summary: 'Unlink a managed Teamerge server whose SSH host is gone, without stopping it',
-    usage: 'orca environment forget --environment <selector> --yes [--json]',
+    usage: 'teamerge environment forget --environment <selector> --yes [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment', 'yes'],
     notes: [
       'Removes the server from this machine without contacting its host, so the SSH host can then be removed. Use it when the host was deleted or can never be reached again. Requires --yes.',
@@ -79,12 +79,12 @@ export const MANAGED_SERVER_COMMAND_SPECS: CommandSpec[] = [
       SELECTOR_NOTE,
       DESKTOP_NOTE
     ],
-    examples: ['orca environment forget --environment build-box --yes']
+    examples: ['teamerge environment forget --environment build-box --yes']
   },
   {
     path: ['environment', 'cancel-stop'],
     summary: 'Withdraw a managed Teamerge server stop that orcad has not acted on yet',
-    usage: 'orca environment cancel-stop --environment <selector> [--json]',
+    usage: 'teamerge environment cancel-stop --environment <selector> [--json]',
     allowedFlags: [...LOCAL_COMMAND_FLAGS, 'environment'],
     notes: [SELECTOR_NOTE, DESKTOP_NOTE]
   }
