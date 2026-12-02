@@ -6,8 +6,9 @@
 <p align="center"><strong>Parallel coding agents, together, across every teammate’s machine.</strong></p>
 
 <p align="center">
-  Every task in its own git worktree. Every teammate’s agents in one window.<br />
-  No account to make. End-to-end encrypted.
+  An agentic development environment (ADE) for teams.<br />
+  Run Claude Code, Codex and Cursor side by side, each task in its own git worktree.<br />
+  Every teammate’s agents in one window. No account to make. End-to-end encrypted.
 </p>
 
 <p align="center">
@@ -27,9 +28,10 @@ Starting coding agents is easy. Running several of them, while your teammates ru
 the same repository, is where it gets hard: who is changing which file, how work moves from one person
 to another, and how it all lands without a pile of conflicts.
 
-Teamerge is a desktop app for that part. Claude Code, Codex and other agents each work in their own git
-worktree, so attempts never overwrite each other, and every teammate’s agents show up in one Team hub,
-live, while they run on their own laptops.
+Teamerge is a multiplayer ADE for that part: a desktop app that runs the agents you already use. Run Claude
+Code, Codex and Cursor at the same time, in the same repository: each task gets its own git worktree,
+so the agents never overwrite each other, and every teammate’s agents show up in one Team hub, live,
+while they run on their own laptops.
 
 ## What you can do
 
@@ -112,7 +114,7 @@ The build is not notarized by Apple yet, so the first launch needs one extra ste
 Privacy & Security**. The [install guide](docs/install.md) walks through it.
 
 Bring your own agents: Teamerge runs the coding agent CLIs you already have installed, such as Claude
-Code and Codex.
+Code, Codex and Cursor’s `cursor-agent`.
 
 ## Quick start
 
