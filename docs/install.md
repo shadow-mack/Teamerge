@@ -1,7 +1,8 @@
 # Installing Teamerge on macOS
 
-1. Download `teamerge-macos-arm64.dmg` (Apple silicon) or `teamerge-macos-x64.dmg` (Intel) from
-   [Releases](https://github.com/shadow-mack/Teamerge/releases/latest).
+1. Download [`teamerge-macos-arm64.dmg`](https://github.com/shadow-mack/Teamerge/releases/latest/download/teamerge-macos-arm64.dmg) from the
+   [latest release](https://github.com/shadow-mack/Teamerge/releases/latest). It runs on Macs with Apple
+   silicon (M1 or later); there is no Intel build yet.
 2. Open the disk image and drag **Teamerge** to **Applications**.
 3. Open Teamerge from Applications.
 
@@ -34,6 +35,7 @@ ln -sf /Applications/Teamerge.app/Contents/Resources/bin/teamerge /usr/local/bin
 
 ## Updating
 
-Teamerge checks [Releases](https://github.com/shadow-mack/Teamerge/releases) and offers new versions in the
-app. Every teammate should run the same version: the team relay’s message format can change between
+Teamerge checks [Releases](https://github.com/shadow-mack/Teamerge/releases) and tells you in the app when a
+new version is out. If installing it from the app doesn’t work, download the new `.dmg` and replace the copy
+in Applications. Every teammate should run the same version: the team relay’s message format can change between
 releases.

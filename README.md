@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/shadow-mack/Teamerge/releases/latest"><strong>Download for macOS</strong></a> ·
+  <a href="https://github.com/shadow-mack/Teamerge/releases/latest/download/teamerge-macos-arm64.dmg"><strong>Download for macOS</strong></a> ·
   <a href="docs/install.md">Install guide</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#build-from-source">Build from source</a>
@@ -104,8 +104,9 @@ flowchart LR
 
 ## Install
 
-Teamerge runs on macOS, on Apple silicon and Intel Macs. Download the `.dmg` for your Mac from
-[Releases](https://github.com/shadow-mack/Teamerge/releases/latest) and drag Teamerge to Applications.
+Teamerge runs on Macs with Apple silicon (M1 or later). There is no Intel build yet. Download
+[`teamerge-macos-arm64.dmg`](https://github.com/shadow-mack/Teamerge/releases/latest/download/teamerge-macos-arm64.dmg) from the
+[latest release](https://github.com/shadow-mack/Teamerge/releases/latest), open it and drag Teamerge to Applications.
 
 The build is not notarized by Apple yet, so the first launch needs one extra step in **System Settings →
 Privacy & Security**. The [install guide](docs/install.md) walks through it.
