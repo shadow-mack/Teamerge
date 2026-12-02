@@ -42,12 +42,17 @@ export function RemotePaneViewer(): React.JSX.Element | null {
       convertEol: false,
       scrollback: 5000,
       theme: dark
-        ? { background: '#161618', foreground: '#e5e5ea', cursor: '#0a84ff' }
+        ? {
+            background: '#111113',
+            foreground: '#ededea',
+            cursor: '#ff7a1f',
+            selectionBackground: 'rgba(255, 122, 31, 0.28)'
+          }
         : {
             background: '#ffffff',
-            foreground: '#1d1d1f',
-            cursor: '#0071e3',
-            selectionBackground: '#b3d7ff'
+            foreground: '#141414',
+            cursor: '#b8490b',
+            selectionBackground: 'rgba(184, 73, 11, 0.2)'
           }
     })
     term.open(hostRef.current)

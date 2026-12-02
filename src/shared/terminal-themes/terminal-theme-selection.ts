@@ -21,7 +21,7 @@ import type { TerminalOscColorQueryReplyColors } from '../terminal/protocol/quer
 import { TERMINAL_THEME_CATALOG } from './terminal-theme-catalog'
 import type { TerminalThemeMap } from './types'
 
-export const DEFAULT_TERMINAL_THEME_DARK = 'Ghostty Default Style Dark'
+export const DEFAULT_TERMINAL_THEME_DARK = 'Teamerge Graphite'
 export const DEFAULT_TERMINAL_THEME_LIGHT = 'Builtin Tango Light'
 
 export type TerminalThemeSelectionSettings = Pick<

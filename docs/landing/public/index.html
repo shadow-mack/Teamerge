@@ -18,25 +18,25 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <style>
       :root {
-        --bg: #ffffff;
-        --bg-soft: #f5f5f7;
-        --fg: #1d1d1f;
-        --muted: #5f5f64;
-        --line: #e3e3e8;
-        --accent: #0071e3;
-        --accent-2: #5e5ce6;
+        --bg: #fbfbfa;
+        --bg-soft: #f1f1ef;
+        --fg: #141414;
+        --muted: #5c5c61;
+        --line: #e4e4e0;
+        --accent: #b8490b;
+        --on-accent: #ffffff;
         --card: #ffffff;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #0f0f11;
-          --bg-soft: #18181b;
-          --fg: #f5f5f7;
-          --muted: #a5a5aa;
-          --line: #2c2c2e;
-          --accent: #3b8cff;
-          --accent-2: #8e8dff;
-          --card: #1c1c1e;
+          --bg: #0b0b0d;
+          --bg-soft: #141417;
+          --fg: #ededea;
+          --muted: #9d9da3;
+          --line: #26262b;
+          --accent: #ff7a1f;
+          --on-accent: #160a02;
+          --card: #17171a;
         }
       }
       * {
@@ -117,8 +117,8 @@
         font-size: 16px;
       }
       .btn.primary {
-        background: linear-gradient(135deg, var(--accent-2), var(--accent));
-        color: #fff;
+        background: var(--accent);
+        color: var(--on-accent);
       }
       .btn.secondary {
         border: 1px solid var(--line);

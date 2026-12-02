@@ -2,7 +2,6 @@ import React, { useEffect } from 'react'
 import {
   ArrowDownToLine,
   Flag,
-  GitMerge,
   Inbox,
   MessagesSquare,
   NotebookPen,
@@ -28,6 +27,7 @@ import { TeamLandingSection } from './TeamLandingSection'
 import { TeamRacesSection } from './TeamRacesSection'
 import { TeamSettingsSection } from './TeamSettingsSection'
 import { RemotePaneViewer } from './RemotePaneViewer'
+import { TeamergeMark } from './teamerge-mark'
 import { translate } from '@/i18n/i18n'
 
 type NavItem = { id: TeamSection; label: string; icon: React.ComponentType<{ className?: string }> }
@@ -86,7 +86,7 @@ const navGroups = (): { label: string; items: NavItem[] }[] => [
   }
 ]
 
-function useBadges(): Partial<Record<TeamSection, { count: number; tone: 'red' | 'blue' }>> {
+function useBadges(): Partial<Record<TeamSection, { count: number; tone: 'red' | 'accent' }>> {
   const handoffs = useTeamergeStore((s) => s.handoffs)
   const reviews = useTeamergeStore((s) => s.reviews)
   const collisions = useTeamergeStore((s) => s.collisions)
@@ -97,9 +97,9 @@ function useBadges(): Partial<Record<TeamSection, { count: number; tone: 'red' |
   const conflicts = collisions.filter((c) => c.conflict).length
   const queued = landing?.items.filter((i) => i.status === 'queued').length ?? 0
   return {
-    inbox: inbox ? { count: inbox, tone: 'blue' } : undefined,
+    inbox: inbox ? { count: inbox, tone: 'accent' } : undefined,
     collisions: conflicts ? { count: conflicts, tone: 'red' } : undefined,
-    landing: queued ? { count: queued, tone: 'blue' } : undefined
+    landing: queued ? { count: queued, tone: 'accent' } : undefined
   }
 }
 
@@ -196,8 +196,8 @@ export default function TeamPage(): React.JSX.Element {
         className="flex w-56 shrink-0 flex-col border-r border-border/70 bg-worktree-sidebar/60 px-2.5 pt-4 pb-3"
       >
         <div className="mb-4 flex items-center gap-2 px-2">
-          <div className="flex size-7 items-center justify-center rounded-lg bg-gradient-to-br from-[#5e5ce6] to-[#0071e3] text-white shadow-sm">
-            <GitMerge className="size-4" />
+          <div className="flex size-7 items-center justify-center rounded-lg bg-brand-ink text-brand-ember ring-1 ring-white/10">
+            <TeamergeMark className="size-4.5" />
           </div>
           <div className="min-w-0">
             <div className="truncate text-[13px] font-semibold leading-4">
@@ -245,7 +245,9 @@ export default function TeamPage(): React.JSX.Element {
                           <span
                             className={cn(
                               'min-w-4.5 rounded-full px-1.5 text-center text-2xs leading-4 font-semibold text-white',
-                              badge.tone === 'red' ? 'bg-collision-conflict' : 'bg-primary'
+                              badge.tone === 'red'
+                                ? 'bg-collision-conflict'
+                                : 'bg-primary text-primary-foreground'
                             )}
                           >
                             {badge.count}

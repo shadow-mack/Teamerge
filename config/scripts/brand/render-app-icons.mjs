@@ -75,12 +75,15 @@ function markSvg(color, width, height, markSize) {
 
 function recolor(svgText, { from, to, mark, sheen }) {
   let text = svgText
-    .replace('stop-color="#5e5ce6"', `stop-color="${from}"`)
-    .replace('stop-color="#0071e3"', `stop-color="${to}"`)
-    .replaceAll('stroke="#fff"', `stroke="${mark}"`)
-    .replaceAll('fill="#fff"', `fill="${mark}"`)
+    .replace('stop-color="#232327"', `stop-color="${from}"`)
+    .replace('stop-color="#0b0b0d"', `stop-color="${to}"`)
+    .replaceAll('stroke="#ff7a1f"', `stroke="${mark}"`)
+    .replaceAll('fill="#ff7a1f"', `fill="${mark}"`)
+    .replaceAll('stop-color="#ff7a1f" stop-opacity=".22"', 'stop-color="#ff7a1f" stop-opacity="0"')
   if (!sheen) {
-    text = text.replace('stop-opacity=".22"', 'stop-opacity="0"')
+    text = text
+      .replace('stop-opacity=".1"', 'stop-opacity="0"')
+      .replace('stroke-opacity=".08"', 'stroke-opacity="0"')
   }
   return text
 }
@@ -110,12 +113,12 @@ try {
   resize(master, 256, join(repo, 'resources/icon-dev.png'))
 
   render(
-    recolor(icon, { from: '#2c2c2e', to: '#111113', mark: '#8e8dff', sheen: true }),
+    recolor(icon, { from: '#3a3a3f', to: '#18181b', mark: '#ededea', sheen: true }),
     1024,
     join(repo, 'resources/app-icons/teamerge-midnight.png')
   )
   render(
-    recolor(icon, { from: '#ffffff', to: '#e9eefb', mark: '#2f5fe8', sheen: false }),
+    recolor(icon, { from: '#ffffff', to: '#efefec', mark: '#b8490b', sheen: false }),
     1024,
     join(repo, 'resources/app-icons/teamerge-light.png')
   )
@@ -126,6 +129,7 @@ try {
 
   // Mobile app: iOS wants a full-bleed square; Android, the splash and notifications draw the bare mark.
   const fullBleed = icon
+    .replace(/<rect x="101\.5"[^>]*\/>/, '')
     .replaceAll(
       'x="100" y="100" width="824" height="824" rx="185"',
       'x="0" y="0" width="1024" height="1024"'

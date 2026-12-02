@@ -77,8 +77,8 @@ export function TeamMessagesSection({ tasks }: { tasks: TeamergeRepoTasks }): Re
             )}{' '}
             <code className="font-mono text-xs">
               {translate(
-                'auto.components.teamerge.TeamMessagesSection.cefd9a8216',
-                'teamerge send &lt;task|teammate/task&gt; &quot;…&quot;'
+                'auto.components.teamerge.TeamMessagesSection.sendCommand',
+                'teamerge send <task|teammate/task> "…"'
               )}
             </code>{' '}
             {translate('auto.components.teamerge.TeamMessagesSection.2072e1cd5b', 'and read with')}{' '}

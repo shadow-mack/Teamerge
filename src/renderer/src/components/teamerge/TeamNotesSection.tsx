@@ -1,4 +1,5 @@
 import React, { Suspense, useEffect, useMemo, useState } from 'react'
+import { useConfirmationDialog } from '../confirmation-dialog-context'
 import { toast } from 'sonner'
 import { NotebookPen, Plus, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -22,6 +23,7 @@ export function TeamNotesSection(): React.JSX.Element {
   const [title, setTitle] = useState('')
   const [body, setBody] = useState('')
   const [busy, setBusy] = useState(false)
+  const confirm = useConfirmationDialog()
   const selected = useMemo(
     () => notes.find((note) => note.id === selectedId) ?? null,
     [notes, selectedId]
@@ -193,15 +195,20 @@ export function TeamNotesSection(): React.JSX.Element {
                       'auto.components.teamerge.TeamNotesSection.0b0ef1886f',
                       'Delete note'
                     )}
-                    onClick={() => {
+                    onClick={async () => {
                       if (
-                        window.confirm(
-                          translate(
+                        await confirm({
+                          title: translate(
                             'auto.components.teamerge.TeamNotesSection.e427bba74f',
                             'Delete “{{value0}}” for the whole team?',
                             { value0: selected.title }
-                          )
-                        )
+                          ),
+                          confirmLabel: translate(
+                            'auto.components.teamerge.TeamNotesSection.0b0ef1886f',
+                            'Delete note'
+                          ),
+                          confirmVariant: 'destructive'
+                        })
                       ) {
                         void window.api.teamerge.deleteNote(selected.id)
                         setSelectedId(null)

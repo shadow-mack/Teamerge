@@ -155,7 +155,7 @@ export function ReviewDiffView({
             {translate('auto.components.teamerge.ReviewDiffView.8bd47b5773', 'Finish Review')}
           </Button>
         ) : (
-          <StatusPill tone={review.status === 'done' ? 'green' : 'blue'}>
+          <StatusPill tone={review.status === 'done' ? 'green' : 'accent'}>
             {review.status === 'done'
               ? translate('auto.components.teamerge.ReviewDiffView.fb553080e2', 'Reviewed')
               : translate('auto.components.teamerge.ReviewDiffView.edd3b9405e', 'In review')}

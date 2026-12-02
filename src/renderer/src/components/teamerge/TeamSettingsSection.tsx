@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react'
+import { useConfirmationDialog } from '../confirmation-dialog-context'
 import { toast } from 'sonner'
 import { GitCommitHorizontal, Radio, ScrollText, UserMinus } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -41,6 +42,7 @@ export function TeamSettingsSection(): React.JSX.Element {
     peers: 0
   })
   const [audit, setAudit] = useState<PaneAuditEntry[]>([])
+  const confirm = useConfirmationDialog()
 
   useEffect(() => {
     void window.api.teamerge.localRelayStatus().then(setRelay)
@@ -178,7 +180,7 @@ export function TeamSettingsSection(): React.JSX.Element {
                   <span className="flex items-center gap-2">
                     {member.name}
                     {member.id === me ? (
-                      <StatusPill tone="indigo">
+                      <StatusPill tone="team">
                         {translate(
                           'auto.components.teamerge.TeamSettingsSection.54b32f2062',
                           'You'
@@ -193,15 +195,20 @@ export function TeamSettingsSection(): React.JSX.Element {
                     <Button
                       size="xs"
                       variant="ghost"
-                      onClick={() => {
+                      onClick={async () => {
                         if (
-                          window.confirm(
-                            translate(
+                          await confirm({
+                            title: translate(
                               'auto.components.teamerge.TeamSettingsSection.dbf2b0fe63',
                               'Remove {{value0}} from the team roster?',
                               { value0: member.name }
-                            )
-                          )
+                            ),
+                            confirmLabel: translate(
+                              'auto.components.teamerge.TeamSettingsSection.3c7b8371f8',
+                              'Remove'
+                            ),
+                            confirmVariant: 'destructive'
+                          })
                         ) {
                           void act(
                             () => window.api.teamerge.removeMember(member.id),

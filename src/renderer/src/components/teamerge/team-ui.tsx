@@ -150,16 +150,16 @@ export function MemberAvatar({
   )
 }
 
-export type PillTone = 'neutral' | 'blue' | 'green' | 'amber' | 'red' | 'indigo'
+export type PillTone = 'neutral' | 'accent' | 'green' | 'amber' | 'red' | 'team'
 
 const PILL_TONES: Record<PillTone, string> = {
   neutral: 'bg-muted text-muted-foreground',
-  blue: 'bg-primary/12 text-primary dark:bg-primary/25 dark:text-[#64aaff]',
+  accent: 'bg-primary/12 text-primary dark:bg-primary/15',
   green: 'bg-status-success/12 text-status-success',
   amber:
     'bg-collision-overlap/14 text-[color-mix(in_srgb,var(--collision-overlap)_75%,var(--foreground))]',
   red: 'bg-collision-conflict/12 text-collision-conflict',
-  indigo: 'bg-team-accent/12 text-team-accent'
+  team: 'bg-team-accent/12 text-team-accent dark:bg-team-accent/15'
 }
 
 export function StatusPill({
@@ -224,7 +224,7 @@ export function BranchLabel({
 
 export function agentStateTone(state: string): PillTone {
   if (state === 'working') {
-    return 'blue'
+    return 'accent'
   }
   if (state === 'waiting') {
     return 'amber'

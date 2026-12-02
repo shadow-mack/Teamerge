@@ -130,7 +130,7 @@ function currentTerminal(
   base: ThemeLookBase
 ): ThemeLookPalette['terminal'] {
   const fallback =
-    TERMINAL_THEME_CATALOG[base === 'dark' ? 'Ghostty Default Style Dark' : 'Builtin Tango Light']
+    TERMINAL_THEME_CATALOG[base === 'dark' ? 'Teamerge Graphite' : 'Builtin Tango Light']
   return (
     terminalPalette(resolveTerminalPalette({ ...settings, theme: base }, base === 'dark').theme) ??
     terminalPalette(fallback)!
