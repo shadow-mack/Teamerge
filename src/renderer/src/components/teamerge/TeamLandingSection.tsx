@@ -44,7 +44,7 @@ const landingStatus = (): Record<
   },
   landing: {
     label: translate('auto.components.teamerge.TeamLandingSection.c63319f695', 'Landing'),
-    tone: 'blue',
+    tone: 'accent',
     icon: <Loader2 className="size-4 animate-spin text-primary motion-reduce:animate-none" />
   },
   landed: {

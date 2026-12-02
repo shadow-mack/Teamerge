@@ -19451,7 +19451,6 @@
           "f2a5e03a80": ") warns an agent just before it edits a file another task is changing or has claimed.",
           "252ab7a4a8": "teamerge install-hooks",
           "edca8d6165": ". The pre-edit hook (",
-          "61ea903cfe": "teamerge claim &lt;file&gt;",
           "2a2317012f": "Agents claim files with",
           "06d5ec57ee": "Claims",
           "6695e0757f": "For",
@@ -19467,7 +19466,8 @@
           "56d10148d5": "Collisions",
           "3cdf8300d2": "Claimed {{value0}} for {{value1}}. Other agents are warned before editing it.",
           "1dfc4d4f8c_one": "{{count}} Shared File",
-          "1dfc4d4f8c_other": "{{count}} Shared Files"
+          "1dfc4d4f8c_other": "{{count}} Shared Files",
+          "claimCommand": "teamerge claim <file>"
         },
         "TeamInboxSection": {
           "df3cac26f2": "Waiting",
@@ -19521,10 +19521,10 @@
           "02f65c6ea2": "To task…",
           "0dcf30f57b": "teamerge inbox",
           "2072e1cd5b": "and read with",
-          "cefd9a8216": "teamerge send &lt;task|teammate/task&gt; &quot;…&quot;",
           "17612ed4ca": "Agents talk to each other across tasks and machines with",
           "043e5771fb": "Agent Messages",
-          "35bc3c7e78": "{{value0}} (this machine)"
+          "35bc3c7e78": "{{value0}} (this machine)",
+          "sendCommand": "teamerge send <task|teammate/task> \"…\""
         },
         "TeamNotesSection": {
           "4a8d0d0880": "Choose a note.",
@@ -19627,7 +19627,8 @@
           "fef5262fb7_one": "Keep {{value0}} and delete the other {{count}} attempt (its workspace and uncommitted changes)?",
           "fef5262fb7_other": "Keep {{value0}} and delete the other {{count}} attempts (their workspaces and uncommitted changes)?",
           "ef569fb3a9_one": "Kept {{value0}}. Removed {{count}} other attempt.",
-          "ef569fb3a9_other": "Kept {{value0}}. Removed {{count}} other attempts."
+          "ef569fb3a9_other": "Kept {{value0}}. Removed {{count}} other attempts.",
+          "fileCountOne": "file ·"
         },
         "TeamSettingsSection": {
           "96bc425a6c": "No remote keystrokes yet.",

@@ -56,7 +56,7 @@ export async function cmdContext(flags: Flags): Promise<void> {
     }
     for (const agent of state.remoteAgents) {
       lines.push(
-        `  ${agent.memberName}: ${agent.taskName} [${agent.branch}] · ${agent.agent} · ${agent.state} · ${agent.changedFiles.length} files`
+        `  ${agent.memberName}: ${agent.taskName} [${agent.branch}] · ${agent.agent} · ${agent.state} · ${agent.changedFiles.length} ${agent.changedFiles.length === 1 ? 'file' : 'files'}`
       )
     }
     const claims = data.claims

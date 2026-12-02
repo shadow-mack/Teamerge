@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react'
+import { useConfirmationDialog } from '../confirmation-dialog-context'
 import { toast } from 'sonner'
 import { ArrowLeft, Crown, Equal, Swords, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -19,38 +20,9 @@ import {
 import { NewRaceDialog } from './NewRaceDialog'
 import { translate } from '@/i18n/i18n'
 import { shortRefName } from '@/lib/git-utils'
+import { RaceDiffColumn } from './race-diff-column'
 
 const RACE_REFRESH_MS = 4000
-
-function DiffColumn({ diff }: { diff: string }): React.JSX.Element {
-  if (!diff.trim()) {
-    return (
-      <div className="flex h-full items-center justify-center p-6 text-xs text-muted-foreground">
-        {translate('auto.components.teamerge.TeamRacesSection.4c6293c5ac', 'Untouched')}
-      </div>
-    )
-  }
-  return (
-    <pre className="overflow-auto scrollbar-sleek font-mono text-[11.5px] leading-[18px]">
-      {diff
-        .split('\n')
-        .filter((line) => !/^(diff --git|index |--- |\+\+\+ |new file|deleted file)/.test(line))
-        .map((line, i) => (
-          <div
-            key={i}
-            className={cn(
-              'px-2.5 whitespace-pre',
-              line.startsWith('+') && 'bg-[var(--diff-added-background)]',
-              line.startsWith('-') && 'bg-[var(--diff-removed-background)]',
-              line.startsWith('@@') && 'bg-primary/6 text-muted-foreground'
-            )}
-          >
-            {line || ' '}
-          </div>
-        ))}
-    </pre>
-  )
-}
 
 function RaceDetail({
   race,
@@ -65,6 +37,7 @@ function RaceDetail({
   const [file, setFile] = useState<string | null>(null)
   const [diffs, setDiffs] = useState<string[]>([])
   const [keeping, setKeeping] = useState<string | null>(null)
+  const confirm = useConfirmationDialog()
   const repoPath = tasks.repoPath as string
 
   // Attempts keep changing while their agents work, so the comparison refreshes while open.
@@ -129,8 +102,8 @@ function RaceDetail({
   const keep = async (branch: string): Promise<void> => {
     const losers = race.attempts.filter((a) => a.branch !== branch)
     if (
-      !window.confirm(
-        translate(
+      !(await confirm({
+        title: translate(
           'auto.components.teamerge.TeamRacesSection.fef5262fb7',
           'Keep {{value0}} and delete the other {{count}} attempts (their workspaces and uncommitted changes)?',
           {
@@ -139,8 +112,13 @@ function RaceDetail({
             defaultValue_one:
               'Keep {{value0}} and delete the other {{count}} attempt (its workspace and uncommitted changes)?'
           }
-        )
-      )
+        ),
+        confirmLabel: translate(
+          'auto.components.teamerge.TeamRacesSection.c496ef2677',
+          'Keep This One'
+        ),
+        confirmVariant: 'destructive'
+      }))
     ) {
       return
     }
@@ -207,17 +185,20 @@ function RaceDetail({
             <BranchLabel branch={attempt.branch} className="mt-1 block truncate" />
             <div className="mt-2 text-xs text-muted-foreground">
               {totals[index].files}{' '}
-              {translate('auto.components.teamerge.TeamRacesSection.06d187cbd5', 'files ·')}{' '}
+              {totals[index].files === 1
+                ? translate('auto.components.teamerge.TeamRacesSection.fileCountOne', 'file ·')
+                : translate('auto.components.teamerge.TeamRacesSection.06d187cbd5', 'files ·')}{' '}
               <span className="text-status-success">+{totals[index].added}</span>{' '}
               <span className="text-destructive">−{totals[index].removed}</span>
             </div>
             <Button
               size="sm"
+              variant="outline"
               className="mt-3 w-full"
               disabled={keeping !== null || race.attempts.length < 2}
               onClick={() => void keep(attempt.branch)}
             >
-              <Crown className="size-3.5" />
+              <Crown className="size-3.5 text-primary" />
               {keeping === attempt.branch
                 ? translate('auto.components.teamerge.TeamRacesSection.938daa6b96', 'Keeping…')
                 : translate(
@@ -287,7 +268,7 @@ function RaceDetail({
                 {attempt.label} · {attempt.agent}
               </div>
               <div className="min-h-0 flex-1 overflow-auto scrollbar-sleek">
-                <DiffColumn diff={diffs[index] ?? ''} />
+                <RaceDiffColumn diff={diffs[index] ?? ''} />
               </div>
             </div>
           ))}
@@ -373,7 +354,7 @@ export function TeamRacesSection({ tasks }: { tasks: TeamergeRepoTasks }): React
                       {race.winnerBranch}
                     </StatusPill>
                   ) : (
-                    <StatusPill tone="blue">
+                    <StatusPill tone="accent">
                       {translate('auto.components.teamerge.TeamRacesSection.50b10eaf66', 'Running')}
                     </StatusPill>
                   )}

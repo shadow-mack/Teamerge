@@ -264,7 +264,7 @@ export function TeamInboxSection({ tasks }: { tasks: TeamergeRepoTasks }): React
                       review.status === 'done'
                         ? 'green'
                         : review.status === 'in-review'
-                          ? 'blue'
+                          ? 'accent'
                           : 'amber'
                     }
                   >
@@ -338,7 +338,7 @@ export function TeamInboxSection({ tasks }: { tasks: TeamergeRepoTasks }): React
                 )}
                 subtitle={`${count} ${count === 1 ? 'comment' : 'comments'} · ${relativeTime(review.createdAt)}`}
                 trailing={
-                  <StatusPill tone={review.status === 'done' ? 'green' : 'blue'}>
+                  <StatusPill tone={review.status === 'done' ? 'green' : 'accent'}>
                     {review.status === 'done'
                       ? translate(
                           'auto.components.teamerge.TeamInboxSection.c270cea026',

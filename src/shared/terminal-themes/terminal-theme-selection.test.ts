@@ -9,7 +9,7 @@ import { TERMINAL_THEME_CATALOG } from './terminal-theme-catalog'
 
 const base = {
   theme: 'system' as const,
-  terminalThemeDark: 'Ghostty Default Style Dark',
+  terminalThemeDark: 'Teamerge Graphite',
   terminalUseSeparateLightTheme: true,
   terminalThemeLight: 'Builtin Tango Light'
 }
@@ -25,8 +25,8 @@ describe('the terminal colours a host configures', () => {
       background: '#ffffff'
     })
     expect(resolveConfiguredTerminalColors(base, true)).toEqual({
-      foreground: '#ffffff',
-      background: '#282c34'
+      foreground: '#ededea',
+      background: '#111113'
     })
   })
 
@@ -43,10 +43,10 @@ describe('the terminal colours a host configures', () => {
         { ...base, terminalColorOverrides: { background: '#101010' } },
         true
       )
-    ).toEqual({ foreground: '#ffffff', background: '#101010' })
+    ).toEqual({ foreground: '#ededea', background: '#101010' })
     expect(
       resolveConfiguredTerminalColors({ ...base, terminalThemeDark: 'no such theme' }, true)
-    ).toEqual({ foreground: '#ffffff', background: '#282c34' })
+    ).toEqual({ foreground: '#ededea', background: '#111113' })
   })
 })
 
@@ -59,7 +59,7 @@ describe('terminal colour overrides per theme slot (#10561)', () => {
 
   it('paints each mode with only its own slot overrides', () => {
     expect(resolveTerminalPalette(settings, true).theme).toMatchObject({
-      foreground: '#ffffff',
+      foreground: '#ededea',
       background: '#101010'
     })
     expect(resolveTerminalPalette(settings, false).theme).toMatchObject({
@@ -71,7 +71,7 @@ describe('terminal colour overrides per theme slot (#10561)', () => {
   it('lets light mode that matches dark share the dark slot overrides', () => {
     expect(
       resolveTerminalPalette({ ...settings, terminalUseSeparateLightTheme: false }, false).theme
-    ).toMatchObject({ foreground: '#ffffff', background: '#101010' })
+    ).toMatchObject({ foreground: '#ededea', background: '#101010' })
   })
 
   it('merges an imported palette into the slot on screen once the import applies', () => {
@@ -90,7 +90,7 @@ describe('terminal colour overrides per theme slot (#10561)', () => {
         { ...base, terminalColorOverrides: { background: undefined } },
         true
       )
-    ).toEqual({ foreground: '#ffffff', background: '#282c34' })
+    ).toEqual({ foreground: '#ededea', background: '#111113' })
   })
 })
 
@@ -160,7 +160,7 @@ describe('deleting an imported terminal theme (#32138)', () => {
     const { updates, undo } = terminalCustomThemeRemoval(settings, 'warp:dusk')
     expect(updates).toEqual({
       terminalCustomThemes: [kept],
-      terminalThemeDark: 'Ghostty Default Style Dark',
+      terminalThemeDark: 'Teamerge Graphite',
       terminalColorOverrides: undefined,
       terminalThemeLight: 'Builtin Tango Light',
       terminalColorOverridesLight: undefined

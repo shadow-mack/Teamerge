@@ -10,7 +10,7 @@ import {
 } from './landing-preflight-dismissal'
 import { ShortcutKeyCombo } from './ShortcutKeyCombo'
 import { useShortcutKeyDetails, type ShortcutKeyComboDetails } from '@/hooks/useShortcutLabel'
-import logo from '../../../../resources/teamerge-logo.svg'
+import { TeamergeMark } from './teamerge/teamerge-mark'
 import { translate } from '@/i18n/i18n'
 import { hasGitHubBackedProject, type PreflightIssue } from './landing-preflight-issues'
 import { useLandingPreflightRuntime } from './landing-preflight-runtime'
@@ -96,6 +96,12 @@ function PreflightBanner({
   )
 }
 
+function landingButtonClass(primary: boolean): string {
+  return primary
+    ? 'inline-flex items-center gap-1.5 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-[0_6px_18px_-8px_var(--primary)] transition-colors hover:bg-primary/90 cursor-pointer'
+    : 'inline-flex items-center gap-1.5 rounded-md border border-border/80 bg-secondary/70 px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent cursor-pointer'
+}
+
 export default function Landing(): React.JSX.Element {
   const repos = useAppStore((s) => s.repos)
   const openModal = useAppStore((s) => s.openModal)
@@ -138,18 +144,23 @@ export default function Landing(): React.JSX.Element {
     <div className="absolute inset-0 flex items-center justify-center bg-background">
       <div className="w-full max-w-lg px-6">
         <div className="flex flex-col items-center gap-4 py-8">
-          <div className="flex size-20 items-center justify-center rounded-[22px] bg-gradient-to-br from-[#5e5ce6] to-[#0071e3] shadow-[0_10px_30px_-8px_rgb(0_113_227/0.55),inset_0_1px_0_rgb(255_255_255/0.25)]">
-            <img
-              src={logo}
-              alt={translate('auto.components.Landing.teamergeLogo', 'Teamerge logo')}
-              className="size-12"
+          <div className="relative">
+            <div
+              aria-hidden
+              className="pointer-events-none absolute -inset-10 rounded-full bg-[radial-gradient(closest-side,color-mix(in_srgb,var(--brand-ember)_14%,transparent),transparent)] blur-xl dark:bg-[radial-gradient(closest-side,color-mix(in_srgb,var(--brand-ember)_26%,transparent),transparent)]"
             />
+            <div className="relative flex size-20 items-center justify-center rounded-[22px] bg-brand-ink text-brand-ember ring-1 ring-white/10 shadow-[0_18px_40px_-14px_rgb(0_0_0/0.7),inset_0_1px_0_rgb(255_255_255/0.08)]">
+              <TeamergeMark
+                className="size-12"
+                title={translate('auto.components.Landing.teamergeLogo', 'Teamerge logo')}
+              />
+            </div>
           </div>
           <div className="text-center">
-            <h1 className="text-[34px] leading-10 font-semibold tracking-[-0.03em] text-foreground">
+            <h1 className="text-[34px] leading-10 font-semibold tracking-[-0.035em] text-foreground">
               {translate('auto.components.Landing.teamergeName', 'Teamerge')}
             </h1>
-            <p className="mt-1 text-[13px] text-muted-foreground">
+            <p className="mt-1.5 text-[13px] text-muted-foreground">
               {translate(
                 'auto.components.Landing.teamergeTagline',
                 'Parallel agents, together — across every teammate’s machine.'
@@ -170,7 +181,7 @@ export default function Landing(): React.JSX.Element {
 
           <div className="flex items-center justify-center gap-2.5 flex-wrap">
             <button
-              className="inline-flex items-center gap-1.5 bg-secondary/70 border border-border/80 text-foreground font-medium text-sm px-4 py-2 rounded-md cursor-pointer hover:bg-accent transition-colors"
+              className={landingButtonClass(!hasProjects)}
               onClick={() => openModal('add-repo')}
             >
               <FolderPlus className="size-3.5" />
@@ -178,7 +189,7 @@ export default function Landing(): React.JSX.Element {
             </button>
 
             <button
-              className="inline-flex items-center gap-1.5 bg-secondary/70 border border-border/80 text-foreground font-medium text-sm px-4 py-2 rounded-md cursor-pointer hover:bg-accent transition-colors"
+              className={landingButtonClass(hasProjects)}
               onClick={() => openModal('new-workspace-composer', { telemetrySource: 'unknown' })}
             >
               <GitBranchPlus className="size-3.5" />

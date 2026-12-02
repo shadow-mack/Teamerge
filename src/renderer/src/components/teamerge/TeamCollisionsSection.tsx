@@ -179,8 +179,8 @@ export function TeamCollisionsSection({ tasks }: { tasks: TeamergeRepoTasks }): 
             )}{' '}
             <code className="font-mono">
               {translate(
-                'auto.components.teamerge.TeamCollisionsSection.61ea903cfe',
-                'teamerge claim &lt;file&gt;'
+                'auto.components.teamerge.TeamCollisionsSection.claimCommand',
+                'teamerge claim <file>'
               )}
             </code>
             {translate(

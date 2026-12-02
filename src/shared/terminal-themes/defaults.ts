@@ -1,6 +1,32 @@
 import type { TerminalThemeMap } from './types'
 
 export const DEFAULT_TERMINAL_THEMES: TerminalThemeMap = {
+  // Teamerge's dark default: the app's graphite canvas with an ember cursor; ANSI hues from Ghostty.
+  'Teamerge Graphite': {
+    background: '#111113',
+    foreground: '#ededea',
+    cursor: '#ff7a1f',
+    cursorAccent: '#111113',
+    selectionBackground: '#5c3418',
+    selectionForeground: '#ffffff',
+    black: '#1d1d21',
+    red: '#e5736b',
+    green: '#9cc480',
+    yellow: '#f0c674',
+    blue: '#86a8d4',
+    magenta: '#c19ad0',
+    cyan: '#7fc4ba',
+    white: '#c9c9c6',
+    brightBlack: '#6e6e74',
+    brightRed: '#ff8a80',
+    brightGreen: '#b5d98f',
+    brightYellow: '#ffd27f',
+    brightBlue: '#a3c2ec',
+    brightMagenta: '#d7b3e6',
+    brightCyan: '#9adbd1',
+    brightWhite: '#f5f5f2'
+  },
+
   // Most colors come from Ghostty. Orca raises dark selection contrast because Ghostty's
   // original #3e4451 blends into Codex-style gray instruction blocks.
   'Ghostty Default Style Dark': {
